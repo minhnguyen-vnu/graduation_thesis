@@ -120,7 +120,7 @@ Bảng~\ref{tab:triple_example} là một kịch bản kiểm thử MR-A1 do cô
 \subsection{Điều kiện tiền đề và cách chọn source}
 \label{subsec:method_guard}
 
-Bộ dựng kiểm tra điều kiện tiền đề ngay khi chọn source. Source phải là thao tác ghi dùng \texttt{PUT}, \texttt{PATCH} hoặc \texttt{POST}, có đường dẫn khác với transition. Bộ dựng chọn một thao tác ghi làm source khi kho lưu trữ ca kiểm thử có đồng thời hai quan sát sau:
+Bộ dựng kiểm tra điều kiện tiền đề ngay khi chọn source. Source phải là thao tác ghi dùng \texttt{PUT}, \texttt{PATCH} hoặc \texttt{POST}. Bộ dựng chọn một thao tác ghi làm source khi kho lưu trữ ca kiểm thử có đồng thời hai quan sát sau:
 \begin{enumerate}
     \item Thao tác đã nhận mã 403 ít nhất một lần trong pha tìm kiếm hoặc ở bước sinh phản hồi 403.
     \item Tài khoản nạn nhân từng thực hiện thành công thao tác với mã \texttt{2xx}.
@@ -232,7 +232,7 @@ Naive Bayes là bộ phân loại xác suất dựa trên định lý Bayes, gi�
 \end{itemize}
 Các thao tác còn lại, kể cả thao tác tạo tài khoản mới hay khóa tài khoản, mang nhãn thông thường.
 
-Hai mô hình ngôn ngữ lớn gán nhãn khởi đầu, mỗi mô hình một lượt độc lập. Sau đó, 610 thao tác được kiểm tra thủ công, gồm 66 thao tác có nhãn khác nhau giữa hai lượt và 173 thao tác được cả hai lượt gán nhãn transition. Nhóm còn lại gồm 371 thao tác được chọn ngẫu nhiên từ các thao tác có nhãn thông thường ở cả hai lượt. Sau khi kiểm tra, không thao tác nào trong nhóm 371 mang nhãn transition. Tập nhãn cuối có 209 transition.
+Hai mô hình ngôn ngữ lớn gán nhãn khởi đầu, mỗi mô hình một lượt độc lập. Sau đó, 610 thao tác được kiểm tra thủ công, gồm 41 thao tác có nhãn khác nhau giữa hai lượt và 198 thao tác được cả hai lượt gán nhãn transition. Nhóm còn lại gồm 371 thao tác được chọn ngẫu nhiên từ các thao tác có nhãn thông thường ở cả hai lượt. Sau khi kiểm tra, không thao tác nào trong nhóm 371 mang nhãn transition. Tập nhãn cuối có 209 transition.
 
 Mô hình dùng trong công cụ được học từ toàn bộ tập này, gọi là tập huấn luyện. Tập đánh giá dùng để chấm mô hình gồm các bản đặc tả khác (Mục~\ref{sec:eval_ranking}). Ngoài bảng trọng số dùng để xếp hạng thao tác, mô hình còn có các bảng trọng số riêng để chọn trường vai trò và trường định danh tài khoản nạn nhân.
 
@@ -291,6 +291,6 @@ Bảng~\ref{tab:nb_example} tính điểm của thao tác \texttt{PUT /users/\{u
   \end{tabular}
 \end{table}
 
-Bộ dựng và bộ phán quyết dùng chung quy tắc $\mathrm{score}(op) > 0$, nên bộ dựng không dựng bộ ba nào mà bộ phán quyết loại theo tiêu chí điểm. Bộ phán quyết chỉ nhận lời gọi ở giữa làm transition khi lời gọi đó thỏa mãn quy tắc. Source thỏa mãn quy tắc thì bị bộ phán quyết bỏ qua. Ngưỡng 0 được so với điểm đã gồm tiên nghiệm. Nếu bỏ tiên nghiệm, \texttt{PUT /reports/\{id\}} đạt $+0{,}250$ nhờ \texttt{v:PUT}, bị coi là transition và bị loại khỏi vai trò source. Khi đó, Oracle 970 không bao giờ báo vi phạm trên reports-api.
+Bộ dựng và bộ phán quyết dùng chung quy tắc $\mathrm{score}(op) > 0$, nên bộ dựng không dựng bộ ba nào mà bộ phán quyết loại theo tiêu chí điểm. Bộ phán quyết chỉ nhận lời gọi ở giữa làm transition khi lời gọi đó thỏa mãn quy tắc. Source thỏa mãn quy tắc thì bị bộ phán quyết bỏ qua. Ngưỡng 0 được so với điểm đã gồm tiên nghiệm. Nếu bỏ tiên nghiệm, \texttt{PUT /reports/\{id\}} đạt $+0{,}250$ nhờ \texttt{v:PUT}, bị coi là transition và bị loại khỏi vai trò source. Khi đó, trên reports-api chỉ còn source \texttt{POST /reports}.
 
 \endgroup

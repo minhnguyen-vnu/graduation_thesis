@@ -111,7 +111,7 @@ Người dùng không phải khai báo transition: mô hình xếp thao tác th�
 \section{Nghiên cứu tình huống trên lỗi thật}
 \label{sec:eval_cases}
 
-Hai ứng dụng pyLoad và artifact-keeper là của bên thứ ba, với lỗi và mã ứng dụng do nhà phát triển của chúng viết. Đặc tả OpenAPI của artifact-keeper giữ nguyên bản của nhà phát triển, trừ một endpoint bị bỏ, còn đặc tả nhóm endpoint \texttt{/json/*} của pyLoad được soạn thủ công cho khóa luận (Mục~\ref{subsec:impl_pyload}).
+Hai ứng dụng pyLoad và artifact-keeper là của bên thứ ba, với lỗi và mã ứng dụng do nhà phát triển của chúng viết. Đặc tả OpenAPI của artifact-keeper giữ nguyên bản của nhà phát triển, trừ một endpoint bị bỏ, còn đặc tả nhóm endpoint \texttt{/json/*} của pyLoad được soạn thủ công cho khóa luận.
 
 Trên pyLoad, công cụ tự nhận diện transition \texttt{POST} \path{/api/set_user_permission} từ đặc tả và xếp hạng 1 trong 3 ứng viên dùng được. Ở cả 10 lượt chạy, bộ ba dùng source \texttt{POST /json/status}, với nạn nhân là tài khoản \texttt{pyload} và tài khoản quản trị là \texttt{alice}. Mỗi lượt cần khôi phục quyền cho \texttt{alice} 1 lần trước khi dựng được bộ ba. Oracle 970 báo vi phạm ở 5/5 lượt trên biến thể có lỗ hổng và 0/5 lượt trên biến thể đã vá.
 
@@ -145,7 +145,7 @@ Không lượt bỏ sót nào đến từ việc bộ phán quyết đọc sai m
 
 Baseline của khóa luận là nhánh chính của EvoMaster upstream tại commit \texttt{dd063b4f9f}. Bản này có sẵn các oracle phân quyền của Şahin và cộng sự \cite{sahin2024bola} và không có Oracle 970. Các oracle đó đối chiếu quyền giữa các tài khoản tại cùng một thời điểm, nên không phán quyết chuỗi hạ quyền rồi dùng lại token cũ của MR-A1. Baseline được chạy 20 seed trên biến thể có lỗ hổng của reports-api và 20 seed trên biến thể có lỗ hổng của vampi-seeded, với cấu hình giống 100 lượt ở Mục~\ref{sec:eval_design} và chỉ khác bản đóng gói của công cụ. Các lượt này nằm ngoài 100 lượt đó.
 
-Bảng~\ref{tab:upstream_faults} đếm số lượt có từng mã lỗi mà baseline báo. Trên reports-api, 286 trong 1.182 ca kiểm thử xuất ra mang ít nhất một lỗi. Trên vampi-seeded, con số này là 929 trong 2.188 ca. Mã 305 trên reports-api đều nằm ở \texttt{POST /auth/login}, còn trên vampi-seeded nằm ở \texttt{DELETE} \path{/users/v1/{username}}. Không mã nào trong bảng báo quyền còn sót lại sau lần hạ quyền.
+Bảng~\ref{tab:upstream_faults} đếm số lượt có từng mã lỗi mà baseline báo. Trên reports-api, 286 trong 1.182 ca kiểm thử xuất ra mang ít nhất một lỗi. Trên vampi-seeded, con số này là 705 trong 2.188 ca. Mã 305 trên reports-api đều nằm ở \texttt{POST /auth/login}, còn trên vampi-seeded nằm ở \texttt{DELETE} \path{/users/v1/{username}}. Không mã nào trong bảng báo quyền còn sót lại sau lần hạ quyền.
 
 \begin{table}[htbp]
   \centering

@@ -1,9 +1,0 @@
-S304-N0014,0,,,,resource
-S304-N0029,0,,,,resource
-S304-N0038,0,,,,resource
-S304-N0039,1,body:members,,,
-S304-N0045,1,body:members,,,
-S304-N0080,1,body:user,,,
-S304-N0085,1,body:user,,,
-S304-N0087,1,body:user,,,
-S506-N0015,0,,,,resource

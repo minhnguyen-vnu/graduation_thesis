@@ -1,6 +1,0 @@
-PASS  gaps-array-body-cmdline-only-jar-differs     full command lines differ only in the jar path
-PASS  gaps-array-body-schema-lines-identical       2 schema-only lines, first diff none
-INFO  gaps-array-body-aa                           DC twice: differ, line 16: "Privilege-restore refused for 'boss' by 'alice' with role 'OWNER' on PUT:/teams/{team}/members -> 404" vs "Privilege-restore refused for 'boss' by 'alice' with role 'OWNER' on PUT:/teams/{team}/members -> 400"
-FAIL  gaps-array-body-trace-identical-to-one-ref   A/A differs, so new must equal one DC run; vs refA line 18: "Privilege-restore refused for 'bob' by 'alice' with role 'ADMIN' on PUT:/teams/{team}/members -> 400" vs "Privilege-restore refused for 'bob' by 'alice' with role 'ADMIN' on PUT:/teams/{team}/members -> 404"; vs refB line 16: "Privilege-restore refused for 'boss' by 'alice' with role 'OWNER' on PUT:/teams/{team}/members -> 404" vs "Privilege-restore refused for 'boss' by 'alice' with role 'OWNER' on PUT:/teams/{team}/members -> 400"
-PASS  gaps-array-body-970-same                     970 new False refA False refB False
-summary 3/4 checks passed

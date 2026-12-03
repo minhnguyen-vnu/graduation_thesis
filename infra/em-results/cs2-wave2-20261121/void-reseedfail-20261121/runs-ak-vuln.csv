@@ -1,6 +1,0 @@
-arm,seed,maxtime,exit,det970,assembled,void,unconfirmed,evaluated,victim_login,admin_login,viewer_login,sleep,triple
-vuln,1,1200s,RESEED,ERR,0,0,0,NA,NA,NA,NA,NA,NA
-vuln,2,1200s,RESEED,ERR,0,0,0,NA,NA,NA,NA,NA,NA
-vuln,3,1200s,RESEED,ERR,0,0,0,NA,NA,NA,NA,NA,NA
-vuln,4,1200s,RESEED,ERR,0,0,0,NA,NA,NA,NA,NA,NA
-vuln,5,1200s,RESEED,ERR,0,0,0,NA,NA,NA,NA,NA,NA

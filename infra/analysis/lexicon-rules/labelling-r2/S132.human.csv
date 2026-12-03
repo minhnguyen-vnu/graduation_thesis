@@ -1,6 +1,0 @@
-"row_id","spec_id","method","path","summary","description","param_names","body_field_names","enum_values","annotator","label","rule_id","doubt_token","note","final_label"
-"S132-0021","S132","PUT","/boards/{idBoard}/members","updateBoardsMembersByIdBoard()","","idBoard;key;token","email;fullName;type","","human","N","N5","","","N"
-"S132-0023","S132","PUT","/boards/{idBoard}/members/{idMember}","updateBoardsMembersByIdBoardByIdMember()","","idBoard;idMember;key;token","email;fullName;type","","human","N","N5","","","N"
-"S132-0151","S132","PUT","/organizations/{idOrg}/members/{idMember}","updateOrganizationsMembersByIdOrgByIdMember()","","idMember;idOrg;key;token","email;fullName;type","","human","N","N5","","","N"
-"S132-0158","S132","PUT","/organizations/{idOrg}/prefs/boardVisibilityRestrict/org","updateOrganizationsPrefsBoardVisibilityRestrictOrgByIdOrg()","","idOrg;key;token","value","","human","N","N5","","","N"
-"S132-0164","S132","PUT","/organizations/{idOrg}/prefs/orgInviteRestrict","updateOrganizationsPrefsOrgInviteRestrictByIdOrg()","","idOrg;key;token","value","","human","N","N5","","","N"

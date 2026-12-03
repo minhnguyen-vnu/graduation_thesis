@@ -1,7 +1,0 @@
-row_id,field,A,B_low,B_high,C
-S505-0008,body:email,,,,email
-S505-0009,body:userId,,,,id
-S505-0026,body:roles,perms,,,
-S505-0027,path:membershipId,,,,id
-S505-0028,path:membershipId,,,,id
-S505-0028,body:roles,perms,,,

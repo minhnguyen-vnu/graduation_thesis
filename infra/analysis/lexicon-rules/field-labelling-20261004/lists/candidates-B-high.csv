@@ -1,7 +1,0 @@
-word,df_pos,df_neg,providers,precision,score,p1,p2,p3
-admin,4,2,3,0.6667,0.4688,1,1,1
-full,6,0,1,1.0,0.4375,0,1,0
-account,2,0,1,1.0,0.375,0,1,0
-holder,2,0,1,1.0,0.375,0,1,0
-write,2,1,1,0.6667,0.3,0,1,0
-manager,1,2,1,0.3333,0.2,0,0,0

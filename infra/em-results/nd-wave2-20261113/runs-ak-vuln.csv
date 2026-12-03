@@ -1,6 +1,0 @@
-arm,seed,maxtime,exit,det970,assembled,void,unconfirmed,evaluated,victim_login,admin_login,viewer_login,sleep,triple
-vuln,1,1200s,0,1,2,7,1,1546,880,604,645,0,transition PATCH:/api/v1/users/{id}, statuses 200/200/200;
-vuln,2,1200s,0,1,2,7,1,1603,900,633,654,0,transition PATCH:/api/v1/users/{id}, statuses 200/200/200;
-vuln,3,1200s,0,0,0,5,2,1574,886,613,647,0,NA
-vuln,4,1200s,0,1,2,7,1,1518,879,598,639,0,transition PATCH:/api/v1/users/{id}, statuses 200/200/200;
-vuln,5,1200s,0,1,2,7,1,1522,881,609,647,0,transition PATCH:/api/v1/users/{id}, statuses 200/200/200;

@@ -1,4 +1,0 @@
-K2 PASS lexicon equals lexicon-new.csv: True; PATCH /api/v1/users/{id}: words ['users', 'admin', 'email', 'name'] hand 0.293071 code 0.293071; PUT /users/{username}/role: words ['username', 'users', 'role'] hand 0.414434 code 0.414434; POST /file-storage/drive-groups: words ['groups', 'name', 'update'] hand 0.096762 code 0.096762
-K3 PASS nested -> ['collaborators']; disjoint -> ['collaborator', 'user']
-K4 PASS flag ['admin']; independent 12/30/6 vs code 12/30/6; score 0.2532; T=1 examples ['gitea.io PATCH /admin/users/{username}', 'gitlab.com PUT /v3/users/{id}', 'files.com POST /group_users']
-ALL PASS

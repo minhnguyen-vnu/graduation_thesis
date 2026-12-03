@@ -1,8 +1,0 @@
-S620-0021,0,,,,create
-S624-0001,0,,,,cred
-S624-0006,0,,,,create
-S624-0007,1,body:items[].id,body:items[].permissions,,
-S624-0020,0,,,,cred
-S624-0032,0,,,,cred
-S624-0033,0,,,,cred
-S624-0036,0,,,,status

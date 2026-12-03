@@ -1,8 +1,0 @@
-S116-0107,0,,,,resource
-S116-0153,0,,,,resource
-S118-0002,0,,,,create
-S123-0021,1,path:founderIdNew,,,
-S123-0032,0,,,,status
-S123-0033,0,,,,status
-S123-0034,1,path:membershipId,path:memberType,,
-S124-0011,0,,,,create

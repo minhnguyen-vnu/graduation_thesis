@@ -1,6 +1,0 @@
-GÓI GÁN NHÃN
-
-1. Giải nén cả thư mục.
-2. Mở HUONG-DAN.html bằng trình duyệt (Chrome, Edge hoặc Firefox) và đọc hết trước khi gán.
-3. Gán nhãn bằng CONG-CU-GAN-NHAN.html. Dữ liệu nằm trong thư mục du-lieu, không mở file trong đó bằng Excel.
-4. Bắt đầu với đợt 1 (du-lieu/dot-1-thu.csv, 20 dòng). Xong đợt 1 thì gửi kết quả cùng thong-tin-nguoi-gan.txt và chờ phản hồi.

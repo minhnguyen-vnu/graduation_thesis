@@ -1,7 +1,0 @@
-S531-0035,0,,,,create
-S531-0036,0,,,,status
-S532-0006,0,,,,cred
-S532-0007,0,,,,cred
-S532-0010,0,,,,create
-S532-0012,1,path:userId,body:role,,
-S532-0025,0,,,,create

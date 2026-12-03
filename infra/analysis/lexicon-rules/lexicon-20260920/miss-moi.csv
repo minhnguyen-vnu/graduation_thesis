@@ -1,8 +1,0 @@
-"row_id","method","path"
-"S107-0025","POST","/organizations/invitations"
-"S107-0035","POST","/scores/{score}/collaborators"
-"S108-0043","DELETE","/repos/{owner}/{repo}/collaborators/{collaborator}"
-"S108-0124","DELETE","/repos/{owner}/{repo}/teams/{team}"
-"S116-0049","DELETE","/attributecategories/{webId}/securityentries/{name}"
-"S116-0107","POST","/eventframes/{webId}/securityentries"
-"S116-0153","DELETE","/tables/{webId}/securityentries/{name}"

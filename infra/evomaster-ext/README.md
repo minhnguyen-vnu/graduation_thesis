@@ -11,7 +11,7 @@ Results: `docs/results.md`. Build, jars, rollback: skill `evomaster-build`. Runn
 `9e779c15dd` plus `wip/trim-restore-20261121-tree.patch`, which carries those comments, so line numbers differ between
 HEAD and the TR2 tree. That tree stacks three changes on `9e779c15dd`: the logic fix of jar LF with the ND change
 (`wip/logic-fix-20261118.md`), the C4 change (`wip/c4-source-status-20261121.md`) and the code cleanup
-(`wip/trim-restore-20261121.patch`). The model file holds the no-duplication model (`lexicon-rules/m2-nodup-20261112/`).
+(`wip/audit-970-54-20261121.md`; tree patch `wip/trim-restore-20261121-tree.patch`). The model file holds the no-duplication model (`infra/gan-nhan/`).
 Commit history, the old-to-new hash table of the 2026-11-22 message rewrite, the jar each commit built, and its
 self-test: `jars.md`.
 
@@ -20,13 +20,11 @@ self-test: `jars.md`.
 | `ExperimentalFaultCategory.kt` | 5 | `SECURITY_STATEFUL_AUTHORIZATION(970)` |
 | `RestSecurityOracle.kt` | 50 | judgment: `handleStatefulAuthorization()` |
 | `RestSecurityBuilder.kt` | 1383 | construction: `addForStatefulAccessControl()`, `buildStatefulAuthzTriple()`, `executeStatefulAuthzTriple()`, Naive Bayes scoring, operator restore, C4 probe |
-| `stateful-authz-model.csv` | 251 | Naive Bayes weights, tables `op`, `role`, `victim`, `low`, `high`, `lowstr`, `highstr` (the no-duplication model in HEAD and in jars ND, LF and TR2; M1 up to `9e779c15dd`; M2 in jar M2, `lexicon-rules/m2-model-20261107/`) |
+| `stateful-authz-model.csv` | 251 | Naive Bayes weights, tables `op`, `role`, `victim`, `low`, `high`, `lowstr`, `highstr` (the no-duplication model in HEAD and in jars ND, LF and TR2; M1 up to `9e779c15dd`; M2 in jar M2) |
 
 `statefulTripleUnderEvaluation` is true only while `executeStatefulAuthzTriple` evaluates its own triple, and the
 handler returns unless it is true (commit `9021b67cf5`).
 
-The `.patch` files directly in this folder predate a history rewrite and do not apply to the current tree.
-Function notes, in Vietnamese: `docs/evomaster-study/03-ham-stateful-authz.md`.
 
 ## 2. Where it plugs in
 

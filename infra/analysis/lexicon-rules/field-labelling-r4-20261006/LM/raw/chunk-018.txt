@@ -1,7 +1,0 @@
-S404-N0012,0,,,,resource
-S404-N0032,0,,,,cred
-S404-N0033,0,,,,cred
-S404-N0034,0,,,,cred
-S404-N0063,0,,,,nonuser
-S404-N0065,1,path:selected_user_id,,,
-S404-N0066,1,path:selected_user_id,,,

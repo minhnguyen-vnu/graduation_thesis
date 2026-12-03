@@ -1,11 +1,9 @@
 import collections
 import csv
-import math
 import os
 import re
 
 BASE = os.path.dirname(os.path.abspath(__file__))
-RES = os.path.dirname(BASE)
 W2 = BASE
 
 ARMS = [
@@ -57,39 +55,3 @@ for target, arm, tag, n in ARMS:
             "; ".join("%s victim %s operator %s %s" % (t[0], t[1], t[2], t[4]) for t in triples)))
     for k in sorted(total):
         print("  total %s: %d" % (k, total[k]))
-
-
-def det_rows(w1, w2_files):
-    d = {}
-    for r in csv.DictReader(open(w1)):
-        d[(r["tier"], r["arm"], int(r["seed"]))] = r["det970"]
-    for arm, path in w2_files:
-        if os.path.exists(path):
-            for r in csv.DictReader(open(path)):
-                d[("ak", arm, int(r["seed"]))] = r["det970"]
-    return d
-
-
-def mcnemar(b, c):
-    n = b + c
-    if n == 0:
-        return 1.0
-    return min(1.0, 2 * sum(math.comb(n, i) for i in range(min(b, c) + 1)) / 2 ** n)
-
-
-LF = det_rows(os.path.join(RES, "lf-wave1-20261118", "runs.csv"),
-              [("vuln", os.path.join(RES, "lf-wave2-20261118", "runs-ak-vuln.csv")),
-               ("fixed", os.path.join(RES, "lf-wave2-20261118", "runs-ak-fixed.csv"))])
-CS2 = det_rows(os.path.join(RES, "cs2-wave1-20261121", "runs.csv"),
-               [("vuln", os.path.join(RES, "cs2-wave2-20261121", "runs-ak-vuln.csv"))])
-TR2 = det_rows(os.path.join(BASE, "runs.csv"),
-               [("vuln", os.path.join(W2, "runs-ak-vuln.csv")), ("fixed", os.path.join(W2, "runs-ak-fixed.csv"))])
-
-print("== det970 paired by (target, arm, seed), McNemar exact two-sided")
-for name_a, a, name_b, b in (("LF", LF, "CS2", CS2), ("CS2", CS2, "TR2", TR2), ("LF", LF, "TR2", TR2)):
-    keys = sorted(set(a) & set(b))
-    bad = [k for k in keys if a[k] not in ("0", "1") or b[k] not in ("0", "1")]
-    lost = [k for k in keys if a[k] == "1" and b[k] == "0"]
-    gained = [k for k in keys if a[k] == "0" and b[k] == "1"]
-    print("  %s vs %s: %d rows paired, %d bad, lost %d %s, gained %d %s, p = %.4f" % (
-        name_a, name_b, len(keys), len(bad), len(lost), lost, len(gained), gained, mcnemar(len(lost), len(gained))))

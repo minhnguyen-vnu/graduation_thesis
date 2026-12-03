@@ -1,8 +1,0 @@
-S506-N0023,0,,,,resource
-S506-N0058,0,,,,resource
-S506-N0061,0,,,,resource
-S506-N0066,0,,,,resource
-S506-N0067,0,,,,resource
-S506-N0068,0,,,,resource
-S506-N0071,1,query:username|query:accountId,query:groupname|query:groupId,,
-S506-N0072,1,body:accountId|body:name,query:groupname|query:groupId,,

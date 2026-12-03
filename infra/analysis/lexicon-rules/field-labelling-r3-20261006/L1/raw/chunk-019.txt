@@ -1,7 +1,0 @@
-S340-0009,0,,,,resource
-S340-0015,0,,,,resource
-S340-0018,0,,,,resource
-S340-0024,0,,,,resource
-S340-0026,0,,,,resource
-S342-0032,1,body:members[].name,body:members[].roles,MEMBER<OWNER,
-S343-0002,0,,,,create

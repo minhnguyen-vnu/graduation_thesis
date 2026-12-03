@@ -1,3 +1,0 @@
-row_id,field,A,B_low,B_high,C
-S342-0032,body:members[].roles,perms,MEMBER,OWNER,
-S342-0032,body:members[].name,,,,name

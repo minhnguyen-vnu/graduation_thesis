@@ -1,6 +1,0 @@
-tier,arm,seed,reset,det970,assembled,void_count,resets,restores_ok,restores_no,statuses,faults
-tier2b,fixed,1,0,0,1,2,0,1,0,200/200/403,100
-tier2b,fixed,2,0,0,1,2,0,1,0,200/200/403,100
-tier2b,fixed,3,0,0,1,2,0,1,0,200/200/403,100
-tier2b,fixed,4,0,0,1,2,0,1,0,200/200/403,100
-tier2b,fixed,5,0,0,1,2,0,1,0,200/200/403,100

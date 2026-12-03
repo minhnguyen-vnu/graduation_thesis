@@ -1,7 +1,0 @@
-lane t2bv start Wed Nov 18 01:58:36 +07 2026 wd=/Users/minhnguyen/IdeaProjects/graduational-thesis/infra/em-results/lf-wave1-20261118/wd/t2bv
-02:17:17 tier2b vuln seed=1 det970=1 assembled=1 void=2 statuses=200/200/200 faults=100|970
-02:35:58 tier2b vuln seed=2 det970=1 assembled=1 void=2 statuses=200/200/200 faults=100|970
-02:54:32 tier2b vuln seed=3 det970=1 assembled=1 void=2 statuses=200/200/200 faults=100|970
-03:13:17 tier2b vuln seed=4 det970=1 assembled=1 void=2 statuses=200/200/200 faults=100|970
-03:31:55 tier2b vuln seed=5 det970=1 assembled=1 void=2 statuses=200/200/200 faults=100|970
-lane t2bv DONE Wed Nov 18 03:31:56 +07 2026

@@ -1,6 +1,0 @@
-spec bb641d2ca26e4b08 ops 82
-user victim@example.com create 201 roles [{'name': 'admin', 'provider_name': 'local', 'assigned_at': '2026-09-30T04:20:54.576867Z'}]
-user viewer@example.com create 201 roles []
-login admin 200
-login victim@example.com 200
-login viewer@example.com 200

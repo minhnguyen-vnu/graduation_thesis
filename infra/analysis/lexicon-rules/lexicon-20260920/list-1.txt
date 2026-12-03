@@ -1,4 +1,0 @@
-client
-members
-permissions
-user

@@ -1,9 +1,0 @@
-interleaved frozen-vs-new start Mon Aug 24 00:20:27 +07 2026
-recorded expectation: 200/200/403, no 970
-00:26:00 frozen-1 statuses=200/200/403 void=3 cov=100% elapsed=333s
-00:31:39 new-1 statuses=200/200/403 void=0 cov=100% elapsed=339s
-00:37:17 frozen-2 statuses=200/200/403 void=0 cov=100% elapsed=338s
-00:42:55 new-2 statuses=200/200/403 void=0 cov=100% elapsed=338s
-00:48:35 frozen-3 statuses=200/200/403 void=0 cov=100% elapsed=340s
-00:54:07 new-3 statuses=NA void=3 cov=100% elapsed=332s
-INTERLEAVE DONE Mon Aug 24 00:54:07 +07 2026

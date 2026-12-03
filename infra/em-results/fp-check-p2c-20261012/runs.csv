@@ -1,7 +1,0 @@
-tier,target,seed,det970,assembled,void,restore_ok,restore_no,statuses
-1,reports-fixed,1,0,1,0,0,0,200/200/403
-1,reports-fixed,2,0,1,0,0,0,200/200/403
-1,reports-fixed,3,0,1,0,0,0,200/200/403
-2,vampi-fixed,1,0,1,0,0,0,200/200/403
-2,vampi-fixed,2,0,0,0,0,0,NA
-2,vampi-fixed,3,0,0,6,0,3,NA

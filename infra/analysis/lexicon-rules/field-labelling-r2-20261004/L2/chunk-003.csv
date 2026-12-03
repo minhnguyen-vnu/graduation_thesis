@@ -1,6 +1,0 @@
-row_id,field,A,B_low,B_high,C
-S507-0015,body:moderator,admin,,,
-S507-0015,body:user_id,,,,id
-S507-0016,body:user_id,,,,id
-S507-0030,path:ID,,,,id
-S508-0010,query:authorID,,,,id

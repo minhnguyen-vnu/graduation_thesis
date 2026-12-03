@@ -1,7 +1,0 @@
-GÓI GÁN NHÃN, ĐỢT 4
-
-1. Giải nén cả thư mục.
-2. Mở HUONG-DAN.html bằng trình duyệt (Chrome, Edge hoặc Firefox). Phiếu gán nhãn giữ nguyên như các đợt trước.
-3. Gán nhãn bằng CONG-CU-GAN-NHAN.html, mở du-lieu/dot-4.csv (823 dòng). Không mở file dữ liệu bằng Excel.
-4. Thư mục da-gan chứa đợt 2 và đợt 3 đã gán xong. Không làm lại.
-5. Xong thì gửi ket-qua-dot-4.csv.

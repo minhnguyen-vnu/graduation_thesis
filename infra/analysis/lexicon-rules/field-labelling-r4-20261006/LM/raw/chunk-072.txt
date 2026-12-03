@@ -1,2 +1,0 @@
-S586-N0111,1,path:username,body:is_admin|body:scopes,,
-S586-N0131,1,path:username,body:is_admin|body:scopes,,

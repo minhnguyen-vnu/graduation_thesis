@@ -1,5 +1,0 @@
-Bạn là người phân xử nhãn. Đọc GUIDE.md (định nghĩa nhãn) rồi đọc hết items.md. Mỗi mục trong items.md là một operation REST cùng hai nhãn X và Y do hai người gán độc lập; bạn không biết ai gán nhãn nào.
-
-Với mỗi mục, chọn nhãn đúng hơn theo GUIDE.md: X hoặc Y. Xét cả T, victim, role, order. Nếu cả hai đều sai một phần, chọn nhãn gần đúng hơn và ghi điều đó trong lý do.
-
-Ghi file adjudication.csv, header `row_id,choice,reason`, một dòng cho mọi mục (57 mục), `choice` là X hoặc Y, `reason` là một câu tiếng Việt, đặt trong ngoặc kép. Đọc items.md theo đoạn bằng offset/limit cho tới hết, không bỏ mục nào. Khi xong, trả lời một dòng: số dòng đã ghi.

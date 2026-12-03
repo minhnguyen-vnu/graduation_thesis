@@ -1,3 +1,0 @@
-S592-N0046,0,,,,nonuser
-S592-N0058,0,,,,nonuser
-S592-N0085,0,,,,status

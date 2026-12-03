@@ -1,9 +1,0 @@
-S505-0016,0,,,,resource
-S505-0018,0,,,,resource
-S505-0020,0,,,,resource
-S505-0022,0,,,,resource
-S505-0023,0,,,,def
-S505-0026,0,,,,create
-S505-0028,1,path:membershipId,body:roles,,
-S506-0003,0,,,,resource
-S506-0024,0,,,,def

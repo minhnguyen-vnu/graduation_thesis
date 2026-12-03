@@ -1,5 +1,0 @@
-tier,arm,seed,d1,det970,assembled,void_count,probe_lines,probe_403,statuses,faults
-tier1,vuln,11,false,1,1,0,0,0,200/200/200,205|970
-tier1,vuln,12,false,1,1,0,0,0,200/200/200,970
-tier1,vuln,13,false,1,1,0,0,0,200/200/200,970
-tier1,vuln,14,false,1,1,0,0,0,200/200/200,970

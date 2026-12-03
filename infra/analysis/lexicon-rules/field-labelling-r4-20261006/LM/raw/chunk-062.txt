@@ -1,2 +1,0 @@
-S109-N0078,1,path:user_id,,,
-S109-N0079,1,path:user_id,body:access_level,,

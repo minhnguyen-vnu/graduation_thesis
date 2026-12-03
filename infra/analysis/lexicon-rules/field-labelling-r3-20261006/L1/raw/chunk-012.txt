@@ -1,3 +1,0 @@
-S305-0020,1,body:UserIDFK,body:canCommentOnTasks|body:canCreateTasks|body:canDeleteTasks|body:canUpdateTasks|body:isProjectManager|body:isTimesheetApprover,,
-S305-0021,1,body:UserIDFK,body:canCommentOnTasks|body:canCreateTasks|body:canDeleteTasks|body:canUpdateTasks|body:isProjectManager|body:isTimesheetApprover,,
-S306-0005,0,,,,create

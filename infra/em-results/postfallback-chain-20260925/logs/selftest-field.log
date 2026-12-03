@@ -1,9 +1,0 @@
-PASS  lexicon-in-jar        stateful-authz-lexicon.csv ships inside the jar
-PASS  body-word-passes-gate a word present only in a request body ranks PUT:/reports/{id} first
-PASS  absent-word-no-gate   a word in no path and no body leaves 0 candidates and raises nothing
-PASS  path-word-unchanged   a path word still chooses PUT:/users/{username}/role
-PASS  tier1-970             the shipped lexicon still chooses PUT:/users/{username}/role and raises 970
-PASS  fixed-no-970          the wider gate raises nothing on the patched app
-PASS  declared-untouched    a declared transition skips ranking and still raises 970
-
-tat ca kiem tra dat, ket qua o /Users/minhnguyen/IdeaProjects/graduational-thesis/infra/em-results/postfallback-chain-20260925/selftest-field

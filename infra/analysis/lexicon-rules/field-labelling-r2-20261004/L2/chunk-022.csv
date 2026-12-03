@@ -1,5 +1,0 @@
-row_id,field,A,B_low,B_high,C
-S627-0009,body:role,role,,,
-S627-0010,path:uid,,,,id
-S627-0010,body:role,role,,,
-S627-0022,body:saml.roles,perms,,,

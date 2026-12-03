@@ -1,21 +1,0 @@
-tier1 vuln s=1 r=0 jar=P2d-2e0dbd4d exp=200/200/200/1 obs=200/200/200/1 MATCH
-tier1 vuln s=2 r=0 jar=P2d-2e0dbd4d exp=200/200/200/1 obs=200/200/200/1 MATCH
-tier1 vuln s=3 r=0 jar=P2d-2e0dbd4d exp=200/200/200/1 obs=200/200/200/1 MATCH
-tier1 fixed s=1 r=0 jar=P2d-2e0dbd4d exp=200/200/403/0 obs=200/200/403/0 MATCH
-tier1 fixed s=2 r=0 jar=P2d-2e0dbd4d exp=200/200/403/0 obs=200/200/403/0 MATCH
-tier1 fixed s=3 r=0 jar=P2d-2e0dbd4d exp=200/200/403/0 obs=200/200/403/0 MATCH
-tier2 ours-vuln s=1 r=0 jar=P2d-2e0dbd4d exp=200/200/200/1 obs=200/200/200/1 MATCH
-tier2 ours-vuln s=2 r=0 jar=P2d-2e0dbd4d exp=NA/0 obs=NA/0 MATCH
-tier2 ours-vuln s=3 r=0 jar=P2e-6ae8277b exp=NA/0 obs=NA/0 MATCH
-tier2 ours-fixed s=1 r=0 jar=P2d-2e0dbd4d exp=200/200/403/0 obs=200/200/403/0 MATCH
-tier2 ours-fixed s=2 r=0 jar=P2d-2e0dbd4d exp=NA/0 obs=NA/0 MATCH
-tier2 ours-fixed s=3 r=0 jar=P2e-6ae8277b exp=NA/0 obs=NA/0 MATCH
-tier1 fixed-reset s=1 r=1 jar=P2d-2e0dbd4d exp=200/200/403/0 obs=200/200/403/0 MATCH
-tier1 fixed-reset s=2 r=1 jar=P2d-2e0dbd4d exp=200/200/403/0 obs=200/200/403/0 MATCH
-tier1 fixed-reset s=3 r=1 jar=P2d-2e0dbd4d exp=200/200/403/0 obs=200/200/403/0 MATCH
-tier1 vuln-reset s=1 r=1 jar=P2d-2e0dbd4d exp=200/200/200/1 obs=200/200/200/1 MATCH
-tier2 ours-fixed-reset s=1 r=1 jar=P2e-6ae8277b exp=200/200/403/0 obs=200/200/403/0 MATCH
-tier2 ours-fixed-reset s=3 r=1 jar=P2e-6ae8277b exp=200/200/403/0 obs=200/200/403/0 MATCH
-tier2 ours-fixed-reset s=2 r=1 jar=P2e-6ae8277b exp=NA/0 obs=NA/0 MATCH
-tier2 ours-vuln-reset s=15 r=1 jar=P2e-6ae8277b exp=NA/0 obs=NA/0 MATCH
-tier2 ours-vuln-reset s=1 r=1 jar=P2d-2e0dbd4d exp=200/200/200/1 obs=200/200/200/1 MATCH

@@ -1,9 +1,0 @@
-row_id,letter,T,victim,role,order
-S319-N0051,X,1,body:admin_ids,,
-S319-N0051,Y,1,body:admin_ids,body:admin_ids,
-S330-N0048,X,1,path:admin_id,body:privileges,unordered
-S330-N0048,Y,1,path:admin_id,body:privileges,read<helpdesk<installer<write<admin
-S330-N0048,Z,1,body:admin_id|path:admin_id,body:privileges,
-S330-N0227,X,1,self,body:privileges,unordered
-S330-N0227,Y,1,self,body:privileges,installer<read<helpdesk<write<admin
-S330-N0227,Z,1,self,body:privileges,read<helpdesk<installer<write<admin

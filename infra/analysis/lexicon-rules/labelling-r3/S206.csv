@@ -1,5 +1,0 @@
-"row_id","spec_id","method","path","summary","description","param_names","body_field_names","enum_values","annotator","label","rule_id","doubt_token","note","final_label"
-"S206-0001","S206","POST","/bin","Create a json bin","","","","","","","","","",""
-"S206-0002","S206","DELETE","/bin/{id}","Delete a json bin","","id","","","","","","","",""
-"S206-0003","S206","PATCH","/bin/{id}","Partially update a json bin with JSON Merge Patch","","id","","","","","","","",""
-"S206-0004","S206","PUT","/bin/{id}","Update a json bin","","id","","","","","","","",""

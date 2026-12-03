@@ -1,4 +1,0 @@
-jar 0607485b6286ab24
-PASS  rf-baseline-putpatch-only  (jar RF, Airflow: nguon chi PUT/PATCH, khong nguon nao co nan nhan)
-airflow:2: permission denied: /Users/minhnguyen/IdeaProjects/graduational-thesis/infra/airflow-target/reset-3users.sh
-23:57 lượt đầu dừng tay: reset-3users.sh không có quyền chạy (permission denied), Airflow không được reset; lượt lại ở ../postfallback-selftest-20260925-b/

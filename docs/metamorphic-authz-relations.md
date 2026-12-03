@@ -2,7 +2,6 @@
 
 > Working spec for the thesis oracle; thesis chapter 3 is the Vietnamese version. Grounded throughout in the
 > `reports-api` app so every abstract line has a concrete example.
-> Companion: the runnable PoC at `infra/oracle-poc/temporal_oracle_poc.sh`.
 
 ---
 
@@ -272,8 +271,7 @@ otherwise the result is UNCONFIRMED.
   the old credential and turn the follow-up into a 401.
 - The 403 is read from the source only. A call before the source that changes status group under the fresh
   credential makes the result UNCONFIRMED: on reports-api 24 attempts with source `PUT /reports/{id}` were discarded
-  this way; the log does not name the call (`docs/results.md` §1). Jar LF read the last status of a call the victim
-  sent, so its 403 could come from an earlier call such as `POST /reports`.
+  this way; the log does not name the call (`docs/results.md` §1).
 - The status-group check does not see a call that keeps its group but leaves different state.
 - The anonymous replay removes a 403 that does not depend on who calls.
 - The re-login needs no change to authentication: EvoMaster logs every user in at the start of each test

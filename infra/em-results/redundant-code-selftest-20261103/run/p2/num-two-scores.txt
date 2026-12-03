@@ -1,5 +1,0 @@
-SCORE POST /api/set_user_permission 5.6128 gate=True role=permission victim=user
-SCORE POST /auth/login -1.4586 gate=False role=- victim=username
-SCORE POST /docs -4.3998 gate=False role=- victim=title
-SCORE POST /files -4.3998 gate=False role=- victim=title
-SCORE POST /notes -4.3998 gate=False role=- victim=title

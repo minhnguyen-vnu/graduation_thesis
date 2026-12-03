@@ -1,2 +1,0 @@
-S514-N0286,1,body:userId,,,
-S514-N0288,1,path:userId,body:hasAccessToSubDepartments,,

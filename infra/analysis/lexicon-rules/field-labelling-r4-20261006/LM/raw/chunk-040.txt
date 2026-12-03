@@ -1,8 +1,0 @@
-S517-N0560,1,body:users,body:actions,,
-S517-N0561,1,body:users,body:actions,,
-S517-N0562,1,body:users,body:actions,,
-S517-N0564,1,body:users,body:actions,,
-S517-N0565,1,body:users,body:actions,,
-S517-N0575,1,body:id,body:groups|body:is_staff,,
-S517-N0577,1,body:id,body:groups|body:is_staff,,
-S517-N0579,1,path:id,body:groups|body:is_staff,,

@@ -1,2 +1,0 @@
-"row_id","spec_id","method","path","summary","description","param_names","body_field_names","enum_values","annotator","label","rule_id","doubt_token","note","final_label"
-"S201-0029","S201","PUT","/policies/{policyId}","Update policy","Update/replace and existing policy","active;policyId;x-anchore-account","active;created_at;last_updated;policyId;policy_source;policybundle;userId","action=[GO|STOP|WARN];type=[tag|digest|id]","llm","U","U2","policy","Enum action GO/STOP/WARN cho thay day la policy quet anh, khong ro co phai policy phan quyen",""

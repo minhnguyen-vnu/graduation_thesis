@@ -1,4 +1,0 @@
-GROUP corpus strings=71185 mismatches=0
-GROUP edge strings=41 mismatches=0
-GROUP random strings=300000 mismatches=0
-TOTAL compared=742452 mismatches=0

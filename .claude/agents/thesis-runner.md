@@ -1,10 +1,9 @@
 ---
 name: thesis-runner
-description: Runs the heavy thesis jobs - applying a user-approved patch, building, EvoMaster runs and batches, the regression gate, audit and replay. Use only when the user has asked for such a job in the thesis workflow.
+description: Runs the heavy thesis jobs - applying a user-approved patch, building, EvoMaster runs and batches, audit. Use only when the user has asked for such a job in the thesis workflow.
 tools: Read, Grep, Glob, Bash
 skills:
   - em-batch
-  - regression-gate
   - evomaster-build
 ---
 

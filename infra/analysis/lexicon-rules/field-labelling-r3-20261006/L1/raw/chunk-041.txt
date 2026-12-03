@@ -1,8 +1,0 @@
-S537-0003,0,,,,cred
-S537-0004,0,,,,cred
-S538-0001,0,,,,resource
-S538-0002,0,,,,def
-S538-0019,0,,,,create
-S538-0024,0,,,,def
-S538-0029,0,,,,status
-S544-0011,1,self,body:Accounting.UserLevel,,

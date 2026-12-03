@@ -1,7 +1,0 @@
-16:40:43 START arm=vuln seeds=1 maxTime=1200s jar=AF-422f912b
-17:18:42 vuln-seed1-1200s exit=0 det970=1 assembled=1 void=7 evaluated=1571 logins=v:882,a:610,w:656 sleep=0 triple=transition PATCH:/api/v1/users/{id}, statuses 200/200/200;
-17:18:42 DONE arm=vuln det970 per seed: 1:1 
-17:19:43 START arm=vuln seeds=2 3 4 5 maxTime=1200s jar=AF-422f912b
-17:57:36 vuln-seed2-1200s exit=0 det970=0 assembled=0 void=7 evaluated=1603 logins=v:900,a:636,w:658 sleep=0 triple=none
-18:36:00 vuln-seed3-1200s exit=0 det970=0 assembled=0 void=2 evaluated=1568 logins=v:890,a:608,w:646 sleep=0 triple=none
-19:14:10 vuln-seed4-1200s exit=0 det970=0 assembled=0 void=7 evaluated=1567 logins=v:881,a:605,w:650 sleep=0 triple=none

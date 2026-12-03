@@ -1,7 +1,0 @@
-jar 9007f79a3ee95484
-PASS  bamf-exit-0  (bamf seed 1 qua proxy, exit 0)
-FAIL  bamf-email-param-targeted  --  20 dong could not target
-FAIL  bamf-transition-on-victim  --  0 PATCH toi victim
-FAIL  bamf-triple-attempted  --  0 lan thu bo ba
-PASS  tier1-970  (Tier-1 ban loi seed 1 van no 970)
-PASS  tier1-fixed-no-970  (Tier-1 ban da va seed 1 khong co 970)

@@ -1,3 +1,0 @@
-S330-0001,0,,,,create
-S330-0003,1,path:admin_id,body:privileges,read<write<admin,
-S330-0007,0,,,,nonuser

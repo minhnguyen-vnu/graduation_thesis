@@ -1,7 +1,0 @@
-04:06:30 START ak arm=fixed seeds=1 2 3 4 5 maxTime=1200s jar=TR2-3beccb00 (D1 off, no flag)
-04:44:49 ak-fixed-seed1 exit=0 det970=0 assembled=0 void=10 evaluated=1562 logins=v:880,a:604,w:651 triple=none
-05:22:42 ak-fixed-seed2 exit=0 det970=0 assembled=0 void=10 evaluated=1603 logins=v:898,a:633,w:655 triple=none
-06:00:32 ak-fixed-seed3 exit=0 det970=0 assembled=0 void=10 evaluated=1506 logins=v:880,a:602,w:641 triple=none
-06:38:20 ak-fixed-seed4 exit=0 det970=0 assembled=0 void=10 evaluated=1521 logins=v:877,a:598,w:640 triple=none
-07:17:01 ak-fixed-seed5 exit=0 det970=0 assembled=0 void=10 evaluated=1572 logins=v:883,a:613,w:653 triple=none
-07:17:02 DONE ak arm=fixed det970 per seed: 1:0 2:0 3:0 4:0 5:0 

@@ -1,4 +1,0 @@
-S393-0031,0,,,,cred
-S394-0021,0,,,,create
-S394-0023,1,path:userId,body:roleId,,
-S395-0010,0,,,,cred

@@ -1,8 +1,0 @@
-=== reset DB (fresh admin/admin) ===
-backend up ~51s
-=== bootstrap ===
-change admin pw -> 200
-admin re-login is_admin=True
-victim id=c3752dec-c40e-4d14-b6e8-5f6c5b1eec1c is_admin=true
-viewer create -> 200
-victim login is_admin=True  (expect True)

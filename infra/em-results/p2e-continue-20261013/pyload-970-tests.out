@@ -1,2 +1,0 @@
-pyLoad vuln 970 tests 78; transition permission values {'1': 78}; role=0 in 0
-follow-up routes 15: {'POST:/json/abort_link': 5, 'POST:/json/add_account': 5, 'POST:/json/delete_apikey': 5, 'POST:/json/edit_package': 5, 'POST:/json/generate_apikey': 5, 'POST:/json/get_apikeys': 5, 'POST:/json/link_order': 5, 'POST:/json/links': 5, 'POST:/json/move_package': 5, 'POST:/json/package_order': 5, 'POST:/json/save_config': 5, 'POST:/json/set_captcha': 5, 'POST:/json/status': 10, 'POST:/json/update_accounts': 3, 'POST:/json/update_users': 5}

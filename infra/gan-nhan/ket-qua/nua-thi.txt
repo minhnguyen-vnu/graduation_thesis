@@ -1,0 +1,7 @@
+mo hinh: ket-qua/stateful-authz-model.csv, sha256 dcc77b59ed0f94ee
+
+Phan thi: 8674 op, 153 op T, 8521 op N; diem op = prior + tong trong so bang op; chon khi diem > 0
+Bat duoc: op T co diem > 0                  101/153 = 66.0%, CP 95% 57.9–73.5%
+So op diem > 0                              624
+Bao nham: op diem > 0 ma nhan cuoi N        523/624 = 83.8%, CP 95% 80.7–86.6%
+So spec co it nhat mot op diem > 0          77

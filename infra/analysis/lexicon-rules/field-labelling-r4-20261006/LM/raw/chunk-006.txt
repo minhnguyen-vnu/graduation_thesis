@@ -1,9 +1,0 @@
-S330-N0093,0,,,,create
-S330-N0095,0,,,,create
-S330-N0122,0,,,,def
-S330-N0124,0,,,,def
-S330-N0134,0,,,,nonuser
-S330-N0136,0,,,,nonuser
-S330-N0137,0,,,,nonuser
-S330-N0138,0,,,,nonuser
-S330-N0139,0,,,,nonuser

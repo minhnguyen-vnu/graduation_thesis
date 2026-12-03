@@ -1,6 +1,0 @@
-row_id,field,A,B_low,B_high,C
-S567-0012,path:user,,,,name
-S567-0025,path:collaborator,,,,name
-S567-0026,path:collaborator,,,,name
-S567-0026,body:owner,admin,,,
-S567-0026,body:permissions,role,read_project,write_project,

@@ -4,7 +4,7 @@ import re
 import sys
 from collections import Counter
 
-THESIS = "/Users/minhnguyen/IdeaProjects/graduational-thesis"
+THESIS = "/Users/minhnguyen/IdeaProjects/graduation-thesis"
 EVOMASTER = "/Users/minhnguyen/IdeaProjects/EvoMaster"
 RESULTS = THESIS + "/infra/em-results/"
 PROTECTED_FRAGMENTS = ("infra/em-results", "thesis-backups")

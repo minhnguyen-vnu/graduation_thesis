@@ -1,6 +1,0 @@
-S513-N0002,0,,,,def
-S513-N0003,0,,,,def
-S513-N0026,0,,,,resource
-S513-N0027,0,,,,resource
-S513-N0030,1,query:username,query:groupname,,
-S513-N0031,1,,query:groupname,,

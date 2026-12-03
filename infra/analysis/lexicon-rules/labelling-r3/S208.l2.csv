@@ -1,4 +1,0 @@
-"row_id","spec_id","method","path","summary","description","param_names","body_field_names","enum_values","annotator","label","rule_id","doubt_token","note","final_label"
-"S208-0001","S208","POST","/rest-service-fe/commit-graph-v1/details/{repository}","","Retrieves detailed information about a set of changesets in a repository, designed to be used with the FishEye commit graph","repository","","","llm","N","N2","","",""
-"S208-0002","S208","POST","/rest-service-fe/search-v1/reviewsForChangeset/{repository}","","Retrieve a list of reviews for a changeset in a given repository.","repository","","","llm","N","N2","","",""
-"S208-0003","S208","POST","/rest-service-fe/search-v1/reviewsForChangesets/{repository}","","Retrieve a list of reviews for each given changeset in a given repository.","repository","","","llm","N","N2","","",""

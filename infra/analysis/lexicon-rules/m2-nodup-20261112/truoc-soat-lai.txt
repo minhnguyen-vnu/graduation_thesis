@@ -1,7 +1,0 @@
-PASS 153 op T sau soat lai, 4 op doi sang T, 149 truoc
-M2     truoc bat 116/149 = 77.9%, CP 95% 70.3-84.2%; diem > 0 880, nhan N 764
-M2     sau   bat 117/153 = 76.5%, CP 95% 68.9-82.9%; diem > 0 880, nhan N 763
-M2     4 op doi nhan: ['E004-N0071 2.872', 'E219-N0016 -1.091', 'E219-N0024 -1.091', 'E219-N0033 -1.091']
-bo-lap truoc bat 100/149 = 67.1%, CP 95% 59.0-74.6%; diem > 0 624, nhan N 524
-bo-lap sau   bat 101/153 = 66.0%, CP 95% 57.9-73.5%; diem > 0 624, nhan N 523
-bo-lap 4 op doi nhan: ['E004-N0071 0.929', 'E219-N0016 -1.141', 'E219-N0024 -1.141', 'E219-N0033 -1.141']

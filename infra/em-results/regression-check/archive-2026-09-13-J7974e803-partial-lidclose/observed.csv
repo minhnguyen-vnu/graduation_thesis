@@ -1,6 +1,0 @@
-tier,arm,seed,reset,expected_statuses,observed_statuses,expected_970,observed_970,verdict
-1,vuln,1,0,200/200/200,200/200/200,1,1,MATCH
-1,vuln,2,0,200/200/200,200/200/200,1,1,MATCH
-1,vuln,3,0,200/200/200,200/200/200,1,1,MATCH
-1,fixed,1,0,200/200/403,200/200/403,0,0,MATCH
-1,fixed,2,0,200/200/403,200/200/403,0,0,MATCH

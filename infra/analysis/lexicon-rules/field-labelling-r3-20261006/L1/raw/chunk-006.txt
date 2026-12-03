@@ -1,7 +1,0 @@
-S131-0097,0,,,,create
-S131-0100,1,path:id,body:roles|body:provisioningAllowed,unordered,
-S131-0101,1,path:id,,,
-S131-0103,1,path:id,,,
-S132-0021,1,body:email,body:type,,
-S132-0023,1,path:idMember,body:type,,
-S132-0151,1,path:idMember,body:type,,

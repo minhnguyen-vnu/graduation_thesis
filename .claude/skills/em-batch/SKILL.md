@@ -12,7 +12,7 @@ description: Run EvoMaster black-box against the thesis targets, one run or a ba
 | reports-api | :8080 | :8081 | `POST /reset` | `/v3/api-docs` | `infra/em-config/reports-auth.yaml` |
 | vampi-seeded | :5002 | :5003 | `GET /createdb` | `/openapi.json` | `infra/em-config/vampi-seeded-auth.yaml` |
 | pyLoad | :8090 | :8091 | `POST /thesis/reset` | `file://…/infra/pyload-cve/openapi-merged.json` | `infra/em-config/pyload-auth.yaml` |
-| artifact-keeper | :8080, commit `e56d3aa7e2` | :8080, vendor patch `e64cc5c608` | `infra/em-results/artifactkeeper-20261001/reseed.sh full` | `file://…/infra/em-results/m2-wave2-20261108/openapi-trimmed.json` | `infra/em-results/m2-wave2-20261108/artifactkeeper-auth-proxied.yaml` |
+| artifact-keeper | :8080, commit `e56d3aa7e2` | :8080, vendor patch `e64cc5c608` | `infra/em-results/artifactkeeper-20261001/reseed.sh full` | `file://…/infra/em-results/tr2-wave2-20261121/openapi-trimmed.json` | `infra/em-results/tr2-wave2-20261121/artifactkeeper-auth-proxied.yaml` |
 
 Build and start: `infra/reports-api/README.md`, `infra/vampi-seeded/THESIS-SEED.md`,
 `docs/tier2b-pyload-target.md` §3, `docs/artifact-keeper-target.md` §3. Port 5000 is taken by macOS AirPlay.
@@ -82,8 +82,4 @@ fault codes.
 1. Audit the emitted tests: `python3 infra/em-results/audit970_seeded.py <folder>/tests/* > <folder>/audit970.out`.
    Revalidate the checker on broken copies if the parser changed. pyLoad (session cookie) is not parseable.
 2. Integrity: no 970 without an assembled triple; log counts equal the CSV.
-3. Replay 970 tests against a freshly reseeded SUT with pytest (template `tier1-clean-remeasure/replay_t1.sh`).
-4. Snapshot:
-   `cd /Users/minhnguyen/IdeaProjects && tar --exclude 'graduational-thesis/infra/em-venv' -czf ~/thesis-backups/thesis-full-$(date +%Y%m%d-%H%M).tar.gz graduational-thesis`,
-   then write its `.sha256`.
-5. Update `docs/results.md` in place, naming the jar. Run incidents stay in the folder's `PROTOCOL.md`.
+3. Update `docs/results.md` in place, naming the jar. Run incidents stay in the folder's `PROTOCOL.md`.

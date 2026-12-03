@@ -1,8 +1,0 @@
-row_id,field,A,B_low,B_high,C
-S513-0012,query:username,,,,name
-S513-0022,path:id,role,,,
-S513-0022,query:user,,,,name
-S514-0033,path:userId,,,,id
-S514-0033,body:authorizationSet.id,role,,,
-S514-0033,body:authorizations[].isEnabled,perms,,,
-S514-0034,path:providerUserId,,,,id

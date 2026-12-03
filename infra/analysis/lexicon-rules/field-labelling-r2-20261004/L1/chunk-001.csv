@@ -1,7 +1,0 @@
-row_id,field,A,B_low,B_high,C
-S503-0006,body:principalId,,,,id
-S503-0006,body:principalName,,,,name
-S503-0006,body:role,role,READ_ONLY,ADMIN,
-S503-0007,path:principalId,,,,id
-S503-0008,path:principalId,,,,id
-S503-0008,body:role,role,READ_ONLY,ADMIN,

@@ -1,1 +1,0 @@
-S598-N0103,1,path:userId,body:userGroupName,,

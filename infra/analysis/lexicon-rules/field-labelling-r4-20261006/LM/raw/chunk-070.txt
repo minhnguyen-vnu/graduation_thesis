@@ -1,6 +1,0 @@
-S319-N0048,1,body:user_id,body:admin,,
-S319-N0050,1,body:user_id,body:admin,,
-S319-N0052,1,path:user_id,,,
-S319-N0056,1,body:admin_ids|body:user_ids,body:admin_ids,,
-S319-N0099,1,self,body:attachments_permission|body:billing_permission|body:dav_permission|body:ftp_permission|body:grant_permission|body:group_ids|body:restapi_permission|body:sftp_permission|body:site_admin,,
-S319-N0106,1,path:id,body:attachments_permission|body:billing_permission|body:dav_permission|body:ftp_permission|body:grant_permission|body:group_ids|body:restapi_permission|body:sftp_permission|body:site_admin,,

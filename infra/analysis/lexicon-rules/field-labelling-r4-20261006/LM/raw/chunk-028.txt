@@ -1,9 +1,0 @@
-S210-N0225,0,,,,resource
-S210-N0241,0,,,,resource
-S210-N0242,0,,,,resource
-S210-N0256,1,path:username,,,
-S210-N0257,1,path:username,body:permission,,
-S210-N0274,0,,,,resource
-S210-N0299,0,,,,def
-S210-N0300,0,,,,create
-S210-N0301,0,,,,create

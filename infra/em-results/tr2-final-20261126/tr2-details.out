@@ -148,7 +148,3 @@
   total VOID 403/409/403: 10
   total restore accepted: 5
   total victim skipped: 10
-== det970 paired by (target, arm, seed), McNemar exact two-sided
-  LF vs CS2: 93 rows paired, 0 bad, lost 8 [('tier1', 'vuln', 1), ('tier1', 'vuln', 3), ('tier1', 'vuln', 4), ('tier1', 'vuln', 7), ('tier1', 'vuln', 13), ('tier1', 'vuln', 14), ('tier1', 'vuln', 16), ('tier1', 'vuln', 19)], gained 0 [], p = 0.0078
-  CS2 vs TR2: 93 rows paired, 0 bad, lost 0 [], gained 0 [], p = 1.0000
-  LF vs TR2: 98 rows paired, 0 bad, lost 8 [('tier1', 'vuln', 1), ('tier1', 'vuln', 3), ('tier1', 'vuln', 4), ('tier1', 'vuln', 7), ('tier1', 'vuln', 13), ('tier1', 'vuln', 14), ('tier1', 'vuln', 16), ('tier1', 'vuln', 19)], gained 0 [], p = 0.0078

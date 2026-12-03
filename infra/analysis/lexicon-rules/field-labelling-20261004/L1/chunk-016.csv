@@ -1,7 +1,0 @@
-row_id,field,A,B_low,B_high,C
-S326-0016,body:authorizedEntities,perms,,,
-S326-0016,body:enabled,active,,,
-S326-0021,body:apiKeys[].authorizedEntities,perms,,,
-S326-0021,body:apiKeys[].enabled,active,,,
-S326-0026,body:authorizedEntities,perms,,,
-S326-0026,body:enabled,active,,,

@@ -1,2 +1,0 @@
-ranked ['PUT /permissions/{username} 0.5455', 'PUT /users/{username}/role 0.2727', 'POST /auth/login 0.2000']
-problems none

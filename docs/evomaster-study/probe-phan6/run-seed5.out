@@ -1,5 +1,0 @@
-b6307c2dd247caaf
-reset before: 200
-reset after: 200
-run.sh: line 23: 18200 Terminated: 15          python3 -I proxy.py 18080 8080 traffic-seed$SEED.log
-done -> baseline-seed5.log, traffic-seed5.log, /Users/minhnguyen/IdeaProjects/graduational-thesis/docs/evomaster-study/probe-phan6/tests-seed5

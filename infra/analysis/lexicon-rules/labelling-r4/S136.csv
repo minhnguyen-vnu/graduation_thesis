@@ -1,5 +1,0 @@
-"row_id","spec_id","method","path","summary","description","param_names","body_field_names","enum_values","annotator","label","rule_id","doubt_token","note","final_label"
-"S136-0015","S136","POST","/apps/{appId}/apikeys","Create new API key","","api_partner_id;appId;name","","","","","","","",""
-"S136-0016","S136","DELETE","/apps/{appId}/apikeys/{id}","Remove an api key","","appId;id","","","","","","","",""
-"S136-0030","S136","POST","/apps/{appId}/email/batch","Send emails","","appId;from;messages;need_copy_bcc","","type=[invoice|quote|attachment]","","","","","",""
-"S136-0031","S136","POST","/apps/{appId}/email/document","Send an email","","appId;body;documents;from;need_copy_bcc;recipients;recipients_bcc;recipients_cc;title","","type=[invoice|quote|attachment]","","","","","",""

@@ -1,4 +1,0 @@
-"row_id","spec_id","method","path","summary","description","param_names","body_field_names","enum_values","annotator","label","rule_id","doubt_token","note","final_label"
-"S213-0027","S213","POST","/admin.usergroups.addChannels","","Add one or more default channels to an IDP group.","token","channel_ids;team_id;usergroup_id","","llm","N","N5","","Ghi danh sach channel mac dinh cua usergroup, khong phai truong quyen",""
-"S213-0028","S213","POST","/admin.usergroups.addTeams","","Associate one or more default workspaces with an organization-wide IDP group.","token","auto_provision;team_ids;usergroup_id","","llm","N","N5","","Ghi danh sach team mac dinh cua usergroup",""
-"S213-0029","S213","POST","/admin.usergroups.removeChannels","","Remove one or more default channels from an org-level IDP group (user group).","token","channel_ids;usergroup_id","","llm","N","N5","","Xoa channel khoi danh sach mac dinh, khong phai role cua user",""

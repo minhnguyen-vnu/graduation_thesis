@@ -1,7 +1,0 @@
-lane t2bv start Fri Nov 13 00:53:21 +07 2026 wd=/Users/minhnguyen/IdeaProjects/graduational-thesis/infra/em-results/nd-wave1-20261113/wd/t2bv
-01:12:12 tier2b vuln seed=1 det970=1 assembled=1 void=2 statuses=200/200/200 faults=100|970
-01:30:48 tier2b vuln seed=2 det970=1 assembled=1 void=2 statuses=200/200/200 faults=100|970
-01:49:30 tier2b vuln seed=3 det970=1 assembled=1 void=2 statuses=200/200/200 faults=100|970
-02:08:17 tier2b vuln seed=4 det970=1 assembled=1 void=2 statuses=200/200/200 faults=100|970
-02:26:55 tier2b vuln seed=5 det970=1 assembled=1 void=2 statuses=200/200/200 faults=100|970
-lane t2bv DONE Fri Nov 13 02:26:56 +07 2026

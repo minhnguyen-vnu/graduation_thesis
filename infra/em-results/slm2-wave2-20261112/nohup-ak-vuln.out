@@ -1,7 +1,0 @@
-16:31:49 START ak arm=vuln seeds=1 2 3 4 5 maxTime=1200s jar=SLM2-b8b5cf1a (D1 off, no flag)
-17:09:54 ak-vuln-seed1 exit=0 det970=1 assembled=2 void=10 evaluated=1557 logins=v:880,a:605,w:646 triple=transition PATCH:/api/v1/users/{id}, statuses 200/200/200;
-17:47:45 ak-vuln-seed2 exit=0 det970=1 assembled=2 void=10 evaluated=1608 logins=v:902,a:637,w:655 triple=transition PATCH:/api/v1/users/{id}, statuses 200/200/200;
-18:25:40 ak-vuln-seed3 exit=0 det970=1 assembled=2 void=10 evaluated=1556 logins=v:882,a:604,w:640 triple=transition PATCH:/api/v1/users/{id}, statuses 200/200/200;
-19:03:19 ak-vuln-seed4 exit=0 det970=1 assembled=2 void=10 evaluated=1549 logins=v:878,a:598,w:638 triple=transition PATCH:/api/v1/users/{id}, statuses 200/200/200;
-19:41:56 ak-vuln-seed5 exit=0 det970=1 assembled=2 void=10 evaluated=1560 logins=v:881,a:611,w:648 triple=transition PATCH:/api/v1/users/{id}, statuses 200/200/200;
-19:41:57 DONE ak arm=vuln det970 per seed: 1:1 2:1 3:1 4:1 5:1 

@@ -111,8 +111,7 @@ this target would have been unusable.
 Numbers: `docs/results.md` §1, §4 (jar TR2). The builder before the changes below missed this bug. Five builder changes
 let the tool find it: role and victim binding on query parameters, ranked role values with numeric fallbacks, POST as
 a fallback source, the C4 re-login probe, and retries over operator and value. They were written while running this
-target, so pyLoad is a development target, like artifact-keeper. The full record of that work, with numbers from
-earlier jars: `docs/archive/pyload-journal-pre-M2.md`.
+target, so pyLoad is a development target, like artifact-keeper.
 
 ## 6. Limitations of this target
 

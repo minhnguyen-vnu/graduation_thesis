@@ -1,2 +1,0 @@
-"row_id","spec_id","method","path","summary","description","param_names","body_field_names","enum_values","annotator","label","rule_id","doubt_token","note","final_label"
-"S112-0056","S112","PUT","/{realm}/clients/{id}/management/permissions","Return object stating whether client Authorization permissions have been initialized or not and a reference","","id;realm","enabled;resource;scopePermissions","","llm","U","U3","client","Khong ro client la chu the hay la cau hinh he thong permissions",""

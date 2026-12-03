@@ -1,7 +1,0 @@
-jar 0607485b6286ab24
-PASS  rf-baseline-putpatch-only  (jar RF, Airflow: nguon chi PUT/PATCH, khong nguon nao co nan nhan)
-FAIL  airflow-post-considered  --  exit 1; dong nguon: 00:15:44.902 [main] DEBUG o.e.c.p.r.s.RestSecurityBuilder - Stateful-authorization guarded source candidates: 14 [POST:/api/v2/assets/events, POST:/api/v2/assets/{asset_id}/materialize, POST:/api/v2/backfills, POST:/api/v2/backfills/dry_run, POST:/api/v2/connections/test, POST:/api/v2/connections/defaults, POST:/api/v2/dags/{dag_id}/dagRuns, POST:/api/v2/dags/{dag_id}/dagRuns/{dag_run_id}/clear, POST:/api/v2/dags/{dag_id}/clearPartitions, POST:/api/v2/pools, POST:/api/v2/dags/{dag_id}/dagRuns/{dag_run_id}/taskInstances/{task_id}/xcomEntries, POST:/api/v2/dags/{dag_id}/clearTaskInstances, POST:/auth/fab/v1/roles, POST:/auth/fab/v1/users]
-PASS  airflow-putpatch-replaced  (khong nguon PUT/PATCH nao co nan nhan nen danh sach chi con POST)
-PASS  tier1-putpatch-kept  (co nguon PUT/PATCH co nan nhan, danh sach khong co POST)
-PASS  tier1-970  (Tier-1 ban loi seed 1 van no 970)
-PASS  tier1-fixed-no-970  (Tier-1 ban da va seed 1 khong co 970)

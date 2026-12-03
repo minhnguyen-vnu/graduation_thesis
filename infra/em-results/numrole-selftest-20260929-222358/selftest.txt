@@ -1,9 +1,0 @@
-jar 04c733463c30bab9
-PASS  truthy-exit-0  (truthy seed 1 qua proxy, exit 0)
-PASS  truthy-numeric-values  (harvestReducedRoleCandidates, NumberGene: reduced role values: [1, 0, 2, EVOMASTER, active, blocked, inactive])
-PASS  truthy-role-object-read  (victimRoleValues, roleObjectFields: victim 'victim' current roles [1, superuser];)
-FAIL  truthy-next-value-after-reject  --  put=3 admin:1.0:200;admin:2.0:200;viewer:1.0:200
-PASS  truthy-demotion-accepted  (1 PUT /users/{id} roleId=2 tra 200)
-FAIL  truthy-valid-triple  --  victim 'victim', operator 'admin', codes 200/404/200;victim 'victim', operator 'viewer', codes 200/403/200;victim 'victim', operator 'admin', codes 200/404/200;victim 'victim', operator 'admin', codes 200/403/200;victim 'victim', operator 'viewer', codes 200/404/200;
-PASS  tier1-970  (Tier-1 ban loi seed 1 van no 970)
-PASS  tier1-fixed-no-970  (Tier-1 ban da va seed 1 khong co 970)

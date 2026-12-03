@@ -1,8 +1,0 @@
-chuoi num-role start Tue Sep 29 23:01:18 +07 2026
-23:01:18 giai doan 1: self-test cu tren jar moi
-23:21:09 role-value: 9 PASS, 0 FAIL
-23:42:50 victim-id: 9 PASS, 0 FAIL
-23:42:50 giai doan 2: cong hoi quy
-01:30:29 cong hoi quy: 21 dong, ban da va lech 1, ban loi lech 0 (exit 1)
-01:30:29 DUNG CHUOI: cong hoi quy lech 1 dong ban da va
-CHAIN STOPPED Wed Sep 30 01:30:29 +07 2026

@@ -1,2 +1,0 @@
-"row_id","spec_id","method","path","summary","description","param_names","body_field_names","enum_values","annotator","label","rule_id","doubt_token","note","final_label"
-"S108-0044","S108","PUT","/repos/{owner}/{repo}/collaborators/{collaborator}","Add a collaborator to a repository","","collaborator;owner;repo","permission","","llm","R","R5","","body permission do client dat cho collaborator, co the ha muc dang co",""

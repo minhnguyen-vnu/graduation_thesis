@@ -1,0 +1,31 @@
+
+== reports-api (6 op ghi), transition that: PUT /users/{username}/role
+  qua guard 1, viable 1, transition that hang 1 trong viable
+      score 5.63 role body:role (enum) victim path:username reduced ['VIEWER', 'ADMIN']
+      viable #1 PUT /users/{username}/role                    5.63 role body:role
+
+== vampi-seeded (8 op ghi), transition that: PUT /users/v1/{username}/role
+  qua guard 5, viable 1, transition that hang 1 trong viable
+      score 5.63 role body:role (enum) victim path:username reduced ['user', 'admin']
+      viable #1 PUT /users/v1/{username}/role                 5.63 role body:role
+
+== pyload (62 op ghi), transition that: POST /api/set_user_permission
+  qua guard 4, viable 3, transition that hang 1 trong viable
+      score 2.82 role query:permission (num) victim query:user reduced ['1', '0', '2']
+      viable #1 POST /api/set_user_permission                 2.82 role query:permission
+      viable #2 POST /json/add_user                           1.76 role body:new_role
+      viable #3 POST /api/add_user                            0.66 role query:role
+
+== artifact-keeper (216 op ghi), transition that: PATCH /api/v1/users/{id}
+  qua guard 14, viable 4, transition that hang 3 trong viable
+      score 2.17 role body:is_admin (bool) victim path:id reduced ['false']
+      viable #1 PUT /api/v1/admin/sso/oidc/{id}               4.54 role body:auto_create_users
+      viable #2 POST /api/v1/admin/sso/oidc                   3.27 role body:auto_create_users
+      viable #3 PATCH /api/v1/users/{id}                      2.17 role body:is_admin
+      viable #4 POST /api/v1/users                            2.05 role body:is_admin
+
+Tom tat: diem op cua transition that, hang trong cac op dung duoc
+  reports-api      5.63 hang 1
+  vampi-seeded     5.63 hang 1
+  pyload           2.82 hang 1
+  artifact-keeper  2.17 hang 3

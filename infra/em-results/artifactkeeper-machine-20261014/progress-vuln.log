@@ -1,4 +1,0 @@
-22:19:19 START arm=vuln seeds=1 2 3 4 5 maxTime=1200s jar=P2e-6ae8277b D1=off
-22:57:58 vuln-seed1-1200s exit=0 det970=0 assembled=0 void=17 evaluated=1436 logins=v:883,a:606,w:639 sleep=0 triple=none
-23:35:55 vuln-seed2-1200s exit=0 det970=0 assembled=0 void=17 evaluated=1600 logins=v:899,a:631,w:651 sleep=0 triple=none
-23:52:16 DUNG theo yeu cau user: seed 3 dang chay bi kill; seeds 1-2 FN cung mau (body PATCH is_admin=null). Lech luat: arm vuln dung o 2/5, arm fixed khong chay.

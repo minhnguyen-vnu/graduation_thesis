@@ -1,7 +1,0 @@
-lane t2bf start Sun Nov  8 01:26:29 +07 2026 wd=/Users/minhnguyen/IdeaProjects/graduational-thesis/infra/em-results/m2-wave1-20261108/wd/t2bf
-01:45:14 tier2b fixed seed=1 det970=0 assembled=1 void=2 statuses=200/200/403 faults=100|201
-02:03:54 tier2b fixed seed=2 det970=0 assembled=1 void=2 statuses=200/200/403 faults=100|201
-02:22:38 tier2b fixed seed=3 det970=0 assembled=1 void=2 statuses=200/200/403 faults=100|201
-02:41:30 tier2b fixed seed=4 det970=0 assembled=1 void=2 statuses=200/200/403 faults=100|201
-03:00:15 tier2b fixed seed=5 det970=0 assembled=1 void=2 statuses=200/200/403 faults=100|201
-lane t2bf DONE Sun Nov  8 03:00:16 +07 2026

@@ -1,2 +1,0 @@
-S517-N0580,1,path:id,body:groups|body:is_staff,,
-S211-N0046,1,path:username,body:roles,,

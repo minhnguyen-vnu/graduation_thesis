@@ -28,7 +28,7 @@ Traceback (most recent call last):
     self.handle_one_request()
   File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
     method()
-  File "/Users/minhnguyen/IdeaProjects/graduational-thesis/infra/evomaster-ext/selftest/capture_proxy.py", line 65, in _forward
+  File "/Users/minhnguyen/IdeaProjects/graduation-thesis/infra/evomaster-ext/selftest/capture_proxy.py", line 65, in _forward
     self.wfile.write(rbody)
   File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
     self._sock.sendall(b)

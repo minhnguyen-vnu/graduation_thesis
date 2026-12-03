@@ -27,10 +27,7 @@ khác thì ghi tên jar ở đầu hàng.
 
 | | |
 |---|---|
-| Con số, mô hình bỏ lặp (jar `ND`, `LF`, `TR2`) | Trên nửa thi của corpus gán nhãn lại (237 spec, 8.674 op ghi, 153 op T): 101 op T có điểm dương (66,0%, Clopper–Pearson 57,9–73,5%); 523 trong 624 op điểm dương mang nhãn N (`docs/results.md` §7). Trên target, xếp từ spec tĩnh: op T hạng 1 ở reports-api, vampi-seeded, pyLoad; hạng 3 trong 4 op khả dụng ở artifact-keeper (`lexicon-rules/m2-nodup-20261112/compare_targets_nodup.out`) |
-| Con số, mô hình `M1` (jar `P2e`, `P2f`) | Kiểm chéo theo nhà cung cấp 5 phần × 4 lần lặp: op T đứng đầu ở 16–18, trong 4 đầu ở 21–25 của 47 spec test (`infra/evomaster-ext/wip/p2-design-20261012.md` §1) |
-| Con số, bộ từ vựng (jar `L` tới `AF2`) | Endpoint `R` hạng 1 ở 4 trong 6 spec test, top-8 ở 6 (`docs/lexicon.md` §7). Bộ từ viết tay trước jar `L` (8 từ path + 9 từ param, `firstOrNull`): 0 trong 6 |
-| Đối chứng | Từ vựng (AF2) sang M1 (P2f) trùng từng seed ở mọi ô 970; M1 sang M2 trùng 90/90 hàng; M2 sang mô hình bỏ lặp mất 2 trong 98 hàng (vampi-seeded seed 15, artifact-keeper seed 3, cả hai không dựng được bộ ba), không thêm hàng nào, McNemar p = 0,5. Sửa logic (ND sang LF, cùng mô hình) thêm 3 hàng, không mất hàng nào, McNemar p = 0,25 (`docs/results.md` §6) |
+| Con số, mô hình bỏ lặp (jar `ND`, `LF`, `TR2`) | Trên nửa thi của corpus gán nhãn lại (237 spec, 8.674 op ghi, 153 op T): 101 op T có điểm dương (66,0%, Clopper–Pearson 57,9–73,5%); 523 trong 624 op điểm dương mang nhãn N (`docs/results.md` §7). Trên target, xếp từ spec tĩnh: op T hạng 1 ở reports-api, vampi-seeded, pyLoad; hạng 3 trong 4 op khả dụng ở artifact-keeper (`infra/gan-nhan/ket-qua/target.txt`) |
 | Không do ta viết | pyLoad và artifact-keeper: builder tự chọn transition từ spec, không khai báo. |
 | Giới hạn | 47 spec test của M1 đã bị nhìn nhiều lần: số là thăm dò. Điểm dương chỉ chọn ứng viên. Đường dẫn `/role` của vampi-seeded do ta đặt. |
 
@@ -39,7 +36,6 @@ khác thì ghi tên jar ở đầu hàng.
 | | |
 |---|---|
 | Con số, jar `TR2` | Mọi FN là lượt không dựng được bộ ba; 0 FN có bộ ba. 22 FN: 14 ở vampi-seeded (8 lượt mọi lần thử VOID, 6 lượt không có lần thử), 8 ở reports-api (C4 bỏ mọi lần thử không VOID) (`docs/results.md` §1a). reports-api 12/20, vampi-seeded 6/20 |
-| Đối chứng | Thay đổi C4 (jar LF sang CS2) mất đúng 8 hàng reports-api đó, không thêm hàng nào, McNemar p = 0,008 (`docs/results.md` §6) |
 | Giới hạn | Search phá điều kiện tiền đề: hạ quyền làm source 403, xoá tài khoản nạn nhân. C4 bỏ bộ ba khi một call trước source đổi nhóm mã (`docs/results.md` §7) |
 
 ## Ranh giới phải viết

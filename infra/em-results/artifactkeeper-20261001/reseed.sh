@@ -1,6 +1,6 @@
 #!/bin/bash
 set -u
-cd /Users/minhnguyen/IdeaProjects/graduational-thesis/infra/artifact-keeper-target/src
+cd /Users/minhnguyen/IdeaProjects/graduation-thesis/infra/artifact-keeper-target/src
 CF="-f docker-compose.local-dev.yml -f docker-compose.thesis.yml"
 API=http://localhost:8080/api/v1
 PW='Thesis-Pass-1234'

@@ -1,6 +1,0 @@
-word,df_pos,df_neg,providers,precision,score
-isprojectmanager,2,0,1,1.0,0.375
-admin,5,6,3,0.4545,0.3462
-acladmin,1,0,1,1.0,0.3333
-isowner,1,0,1,1.0,0.3333
-site,1,18,1,0.0526,0.0476

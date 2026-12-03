@@ -1,4 +1,0 @@
-chuoi empty-roles start Wed Sep 30 13:04:16 +07 2026
-13:04:17 giai doan A: bamf seeds 1-10 (target phat trien), bamf-dev-20260930d
-15:26:25 bamf: 15:26:24 seed10-600s-evomaster-ER-06b48c30 exit=0 det970=0 assembled=0 void=5 unconfirmed=0 evaluated_tests=3967 logins=victim:2025,admin:673,viewer:1770 failed_logins=1041 sleep_events=0 triples=victim<admin:200/401/200;victim<viewer:200/403/200;victim<admin:200/401/200;victim<admin:200/401/200;victim<viewer:200/403/200 RUN DONE Wed Sep 30 15:26:25 +07 2026 
-15:26:25 giai doan 2: cong hoi quy

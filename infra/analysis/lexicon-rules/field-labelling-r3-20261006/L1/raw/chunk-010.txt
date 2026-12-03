@@ -1,8 +1,0 @@
-S211-0045,0,,,,create
-S211-0047,1,path:username,body:roles,,
-S213-0031,0,,,,create
-S213-0035,1,body:user_id,,,
-S214-0044,0,,,,cred
-S214-0051,0,,,,cred
-S214-0052,0,,,,cred
-S214-0053,0,,,,cred

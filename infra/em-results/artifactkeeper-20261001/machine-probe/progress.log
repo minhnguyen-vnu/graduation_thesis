@@ -1,9 +1,0 @@
-START Thu Oct  1 14:36:00 +07 2026 seed=1 maxTime=1200s rate=600
-DONE Thu Oct  1 15:20:25 +07 2026 exit=0
-det970=0 assembled=0 void=8 unconfirmed=0 evaluated_tests=1568
-logins victim=1027 admin=751 viewer=767 failed=0 sleep_events=0
---- early-stop eval ---
-rule1 OK (3 accounts logged in)
-rule2 OK (evaluated_tests 1568 >= 389)
-rule3 OK (>=1 triple attempt)
-RESULT: det970=0

@@ -1,5 +1,0 @@
-S514-0023,0,,,,resource
-S514-0031,0,,,,resource
-S514-0033,1,path:userId,body:authorizations|body:authorizationSet,,
-S517-0029,0,,,,def
-S517-0030,0,,,,def

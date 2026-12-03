@@ -1,9 +1,0 @@
-PASS  harvest-is-local      POST:/reset carries no request body and now harvests 0 values
-PASS  loop-advances         2 candidates weighed, the top-scored barren one is skipped for PUT:/users/{username}/role
-PASS  candidate-cap         2 candidate lines, cap is 8
-FAIL  content-type-is-a-value  --  top='POST:/auth/login' reducedRoleValues='0' exit=0; expected 'POST:/auth/login' and 1
-PASS  tier1-970             the shipped lexicon still chooses PUT:/users/{username}/role and raises 970
-PASS  fixed-no-970          the patched app stays silent
-PASS  declared-untouched    a declared transition skips ranking and still raises 970
-
-co kiem tra hong, ket qua o /Users/minhnguyen/IdeaProjects/graduational-thesis/infra/em-results/rolefield-chain-20260924/selftest-harvest

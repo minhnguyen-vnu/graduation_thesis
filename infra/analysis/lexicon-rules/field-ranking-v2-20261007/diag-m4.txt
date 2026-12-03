@@ -1,2 +1,0 @@
-appcenter.ms S101-0104 PATCH /v0.1/apps/{owner_name}/{app_name}/users/{user_email} order viewer<developer<manager | V first ['viewer'] True | RF first ['manager', 'developer', 'viewer'] False
-flat.io S107-0031 PUT /organizations/users/{user} order user<billing=teacher<admin | V first ['user'] True | RF first ['billing', 'teacher', 'user'] False

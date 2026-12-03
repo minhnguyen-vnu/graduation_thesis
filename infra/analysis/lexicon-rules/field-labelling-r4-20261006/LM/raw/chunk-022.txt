@@ -1,5 +1,0 @@
-S394-N0031,1,path:userId,,,
-S397-N0033,0,,,,status
-S397-N0038,1,body:user_id,body:permissions,,
-S397-N0059,0,,,,def
-S397-N0071,0,,,,status

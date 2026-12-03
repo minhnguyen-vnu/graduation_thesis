@@ -1,4 +1,4 @@
-lane t2v start Thu Nov 26 00:30:52 +07 2026 wd=/Users/minhnguyen/IdeaProjects/graduational-thesis/infra/em-results/tr2dbg-wave1-20261126/wd/t2v
+lane t2v start Thu Nov 26 00:30:52 +07 2026 wd=/Users/minhnguyen/IdeaProjects/graduation-thesis/infra/em-results/tr2dbg-wave1-20261126/wd/t2v
 00:36:12 tier2 ours-vuln seed=1 det970=1 assembled=1 void=0 statuses=200/200/200 faults=100|101|209|970
 00:41:33 tier2 ours-vuln seed=2 det970=0 assembled=0 void=0 statuses=NA faults=100|101|209
 00:47:11 tier2 ours-vuln seed=3 det970=0 assembled=0 void=5 statuses=NA faults=100|101|209

@@ -1,3 +1,0 @@
-S357-N0045,0,,,,status
-S123-N0035,0,,,,status
-S338-N0050,0,,,,nonuser

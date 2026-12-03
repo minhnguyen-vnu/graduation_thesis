@@ -1,2 +1,0 @@
-"row_id","spec_id","method","path","summary","description","param_names","body_field_names","enum_values","annotator","label","rule_id","doubt_token","note","final_label"
-"S122-0001","S122","POST","/request","","This is a socket protocol delimited by CRLF (not http)","","authentication;heartbeat;marketSubscription;opTypes;orderSubscriptionMessage","opTypes=[heartbeat|authentication|marketSubscription|orderSubscription]","","","","","",""

@@ -1,4 +1,0 @@
-S213-N0030,1,body:user_id,body:is_restricted|body:is_ultra_restricted,,
-S213-N0032,1,body:user_id,,,
-S213-N0037,1,body:user_id,,,
-S213-N0038,1,body:user_id,,,

@@ -1,4 +1,4 @@
-    lane t2bf start Thu Nov 26 00:30:52 +07 2026 wd=/Users/minhnguyen/IdeaProjects/graduational-thesis/infra/em-results/tr2dbg-wave1-20261126/wd/t2bf
+    lane t2bf start Thu Nov 26 00:30:52 +07 2026 wd=/Users/minhnguyen/IdeaProjects/graduation-thesis/infra/em-results/tr2dbg-wave1-20261126/wd/t2bf
 00:49:32 tier2b fixed seed=1 det970=0 assembled=1 void=2 statuses=200/200/403 faults=100
 01:08:13 tier2b fixed seed=2 det970=0 assembled=1 void=2 statuses=200/200/403 faults=100
 01:26:47 tier2b fixed seed=3 det970=0 assembled=1 void=2 statuses=200/200/403 faults=100

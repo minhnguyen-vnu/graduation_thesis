@@ -1,5 +1,0 @@
-"row_id","spec_id","method","path","summary","description","param_names","body_field_names","enum_values","annotator","label","rule_id","doubt_token","note","final_label"
-"S105-0007","S105","POST","/api/images/selfie","Add a selfie image to the registration.","","apikey","imageData;registrationId","","human","N","N2","","",""
-"S105-0011","S105","PUT","/api/registrations/{id}/contact-details","Updates a registration's contact details.","","apikey;id","deliveryMethod;diallingCode;email;forename;middleName;phoneNumber;surname","deliveryMethod=[0|1|2]","human","N","N2","","phan van voi N5, N6",""
-"S105-0012","S105","PUT","/api/registrations/{id}/override-check-status","Sets an override for a specific check on the registration.","","apikey;id","checkType;comment;status","checkType=[0|1|2|3|4|5|6|7|8];status=[0|1|2|3]","human","N","N2","","",""
-"S105-0015","S105","PUT","/api/registrations/{id}/status","Updates the status of the registration to one specified in the request.","","apikey;id","status","status=[0|1|2|3|4|6]","human","N","N2","","","U"

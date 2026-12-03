@@ -1,7 +1,0 @@
-row_id,field,A,B_low,B_high,C
-S323-0034,body:role,role,,,
-S323-0034,body:contact,,,,id
-S324-0008,path:memberId,,,,id
-S324-0009,path:memberId,,,,id
-S324-0030,body:role,role,,,
-S324-0030,body:customRoleIds,perms,,,

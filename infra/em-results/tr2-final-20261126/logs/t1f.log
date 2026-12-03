@@ -1,4 +1,4 @@
-lane t1f start Thu Nov 26 00:30:52 +07 2026 wd=/Users/minhnguyen/IdeaProjects/graduational-thesis/infra/em-results/tr2dbg-wave1-20261126/wd/t1f
+lane t1f start Thu Nov 26 00:30:52 +07 2026 wd=/Users/minhnguyen/IdeaProjects/graduation-thesis/infra/em-results/tr2dbg-wave1-20261126/wd/t1f
 00:35:44 tier1 fixed seed=1 det970=0 assembled=2 void=1 statuses=200/200/403;201/200/403 faults=
 00:40:36 tier1 fixed seed=2 det970=0 assembled=2 void=1 statuses=200/200/403;201/200/403 faults=
 00:45:36 tier1 fixed seed=3 det970=0 assembled=2 void=1 statuses=200/200/403;201/200/403 faults=

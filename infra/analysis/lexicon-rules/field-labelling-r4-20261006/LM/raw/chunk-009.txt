@@ -1,5 +1,0 @@
-S330-N0336,0,,,,nonuser
-S330-N0337,0,,,,nonuser
-S330-N0339,0,,,,nonuser
-S532-N0002,1,body:userId,body:role,,
-S532-N0020,1,path:userId,body:rolePublicId,,

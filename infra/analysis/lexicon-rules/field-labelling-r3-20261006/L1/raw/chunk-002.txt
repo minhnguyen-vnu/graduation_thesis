@@ -1,9 +1,0 @@
-S104-0015,1,path:userId,body:permissionGroupIds,,
-S104-0018,0,,,,def
-S104-0023,0,,,,create
-S104-0025,0,,,,def
-S105-0016,0,,,,resource
-S105-0017,0,,,,resource
-S107-0007,0,,,,resource
-S107-0013,0,,,,resource
-S107-0025,0,,,,create

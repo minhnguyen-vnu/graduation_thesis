@@ -1,5 +1,0 @@
-approve
-permission
-privilege
-restrict
-roles

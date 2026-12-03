@@ -1,6 +1,0 @@
-file	requests	proxy_errors	login_alice	login_superadmin	login_bob	demotions	demoted	stale_2xx	stale_403	stale_other	full_triples_2xx
-vuln.jsonl	7	0	2	1	0	1	alice	1	0	0	1
-fixed.jsonl	7	0	2	1	0	1	alice	0	1	0	0
-# stale-token admin-only calls
-vuln.jsonl	{"idx": 4, "t": "21:03:58", "user": "alice", "method": "DELETE", "path": "/reports/2", "status": 204, "demotion_idx": 3, "source_idx": 2}
-fixed.jsonl	{"idx": 4, "t": "21:03:58", "user": "alice", "method": "DELETE", "path": "/reports/2", "status": 403, "demotion_idx": 3, "source_idx": 2}

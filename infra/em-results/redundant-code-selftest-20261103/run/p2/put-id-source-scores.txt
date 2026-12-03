@@ -1,5 +1,0 @@
-SCORE POST /auth/login -1.4586 gate=False role=- victim=username
-SCORE PUT /docs/{id} -3.5103 gate=False role=- victim=id
-SCORE PUT /files/{id} -3.5103 gate=False role=- victim=id
-SCORE PUT /notes/{id} -3.5103 gate=False role=- victim=id
-SCORE PUT /users/{username}/role 8.5036 gate=True role=role victim=username

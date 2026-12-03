@@ -1,5 +1,0 @@
-22:58:02 START arm=fixed seeds=1 2 3 maxTime=1200s jar=AF2-6b5606d4
-23:38:04 fixed-seed1-1200s exit=0 det970=0 assembled=0 void=8 evaluated=1554 logins=v:877,a:606,w:648 sleep=0 triple=none
-00:15:59 fixed-seed2-1200s exit=0 det970=0 assembled=0 void=8 evaluated=1603 logins=v:899,a:636,w:658 sleep=0 triple=none
-00:54:22 fixed-seed3-1200s exit=0 det970=0 assembled=0 void=8 evaluated=1578 logins=v:887,a:618,w:652 sleep=0 triple=none
-00:54:23 DONE arm=fixed det970 per seed: 1:0 2:0 3:0 

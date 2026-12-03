@@ -1,6 +1,0 @@
-row_id,field,A,B_low,B_high,C
-S201-0002,path:accountname,,,,name
-S201-0003,path:accountname,,,,name
-S201-0003,body:state,active,,,
-S201-0005,path:username,,,,name
-S201-0007,path:username,,,,name

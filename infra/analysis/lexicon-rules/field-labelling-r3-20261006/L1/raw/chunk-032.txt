@@ -1,6 +1,0 @@
-S501-0007,0,,,,nonuser
-S503-0006,1,body:principalId|body:principalName,body:role,READ_ONLY<DEVELOPER<ADMIN,
-S503-0007,1,path:principalId,,,
-S503-0008,1,path:principalId,body:role,READ_ONLY<DEVELOPER<ADMIN,
-S503-0021,0,,,,resource
-S505-0002,0,,,,create

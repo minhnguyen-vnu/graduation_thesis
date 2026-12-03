@@ -1,3 +1,0 @@
-tier,arm,seed,d1,det970,assembled,void_count,probe_lines,probe_403,statuses,faults,minimization_timeout
-tier2,vuln,3,false,0,0,7,0,0,NA,100|101|209,0
-tier2,vuln,4,false,0,0,0,0,0,NA,100|101|205|209,0

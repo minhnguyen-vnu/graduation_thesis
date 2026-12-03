@@ -1,9 +1,0 @@
-kind,word,score
-path,reports,0.9000
-param,id,0.9000
-a line with no comma at all
-path,onlytwofields
-path,badscore,notanumber
-unknownkind,foo,0.5000
-
-path,reports,0.9000

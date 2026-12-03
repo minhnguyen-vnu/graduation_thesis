@@ -2,8 +2,8 @@
 
 Đo baseline: jar EvoMaster upstream master trên hai target gieo lỗi bản lỗi, mỗi target 20 seed (40 hàng), **cờ giống
 hệt `tr2-wave1-20261121`** (chỉ đổi jar + thư mục output). Mục đích: so cái upstream tự phát hiện trên reports-api và
-vampi với oracle 970 của luận văn, trên cùng cờ. Việc user giao qua phiên `graduational-thesis-1c`; phiên này (Opus 4.8,
-`graduational-thesis-de`) đo. Theo CLAUDE.md §2 (Đo đạc) và skill `em-batch`. Không sửa cây mã EvoMaster, không dựng
+vampi với oracle 970 của luận văn, trên cùng cờ. Việc user giao qua phiên `graduation-thesis-1c`; phiên này (Opus 4.8,
+`graduation-thesis-de`) đo. Theo CLAUDE.md §2 (Đo đạc) và skill `em-batch`. Không sửa cây mã EvoMaster, không dựng
 jar, không commit, không sửa `docs/results.md`.
 
 ## Jar
@@ -89,4 +89,4 @@ Không có. Batch chạy xong 40/40 hàng (reports 20 + vampi 20), 0 ERR, 0 STOP
 
 Gộp `runs.csv` (40 hàng); kiểm toàn vẹn (số hàng CSV = số log, mỗi hàng có `report.json`); bảng tóm tắt theo target: mỗi
 mã fault → số seed (/20) có mã đó, ghi rõ jar `b6307c2d` cạnh bảng; snapshot `~/thesis-backups/` + `.sha256`; nhắn phiên
-`graduational-thesis-1c`.
+`graduation-thesis-1c`.

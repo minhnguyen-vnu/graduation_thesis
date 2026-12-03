@@ -1,4 +1,0 @@
-"row_id","spec_id","method","path","summary","description","param_names","body_field_names","enum_values","annotator","label","rule_id","doubt_token","note","final_label"
-"S106-0015","S106","POST","/rest-service/reviews-v1/{id}/comments/{cId}/markAsRead","","Mark the given comment as read for the user used to make this POST.","cId;id","","","human","N","N6","","phan van voi N2, nhung description co user",""
-"S106-0019","S106","POST","/rest-service/reviews-v1/{id}/complete","","Completes the review for the current user","id;ignoreWarnings","","","human","N","N6","","",""
-"S106-0028","S106","POST","/rest-service/reviews-v1/{id}/reviewitems/details","","Adds the given review item to the review. This will always create a new review item, even if there is an existing one with the same data in the review (in which case the existing item will be replaced).","id","","","human","N","N2","","",""

@@ -1,4 +1,0 @@
-S136-0003,0,,,,create
-S136-0004,0,,,,create
-S136-0007,1,path:userId,query:policy_profile_id,,
-S136-0159,0,,,,create

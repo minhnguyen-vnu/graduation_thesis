@@ -1,5 +1,0 @@
-S132-N0149,0,,,,create
-S132-N0150,1,path:idMember,,,
-S132-N0153,0,,,,status
-S132-N0154,1,path:idMembership,body:type,,
-S132-N0165,0,,,,resource

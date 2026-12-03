@@ -1,4 +1,0 @@
-train xep hang | 11 spec co R | top-1 8/11 = 0.727 | top-3 11/11 = 1.000 | top-8 11/11 = 1.000
-train bo loc  | TP 29 FN 10 FP 58 | precision 0.333 | recall 0.744
-test  xep hang | 6 spec co R | top-1 4/6 = 0.667 | top-3 6/6 = 1.000 | top-8 6/6 = 1.000
-test  bo loc  | TP 8 FN 7 FP 39 | precision 0.170 | recall 0.533

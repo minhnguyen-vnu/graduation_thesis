@@ -1,7 +1,0 @@
-S210-N0319,0,,,,cred
-S210-N0320,0,,,,cred
-S210-N0381,0,,,,create
-S210-N0382,0,,,,status
-S210-N0383,0,,,,status
-S210-N0384,0,,,,status
-S210-N0386,0,,,,nonuser

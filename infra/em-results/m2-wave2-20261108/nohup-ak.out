@@ -1,2 +1,0 @@
-06:01:29 START ak arm=vuln seeds=1 2 3 4 5 maxTime=1200s jar=M2-917c57dd (D1 off, no flag)
-06:40:05 ak-vuln-seed1 exit=0 det970=1 assembled=2 void=10 evaluated=1557 logins=v:877,a:603,w:644 triple=transition PATCH:/api/v1/users/{id}, statuses 200/200/200;

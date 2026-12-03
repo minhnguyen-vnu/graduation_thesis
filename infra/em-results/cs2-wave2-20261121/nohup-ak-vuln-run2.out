@@ -1,4 +1,0 @@
-19:16:22 START ak arm=vuln seeds=1 2 3 4 5 maxTime=1200s jar=CS2-f3412dc8 (D1 off, no flag)
-19:55:46 ak-vuln-seed1 exit=0 det970=1 assembled=3 void=6 evaluated=1551 logins=v:879,a:604,w:644 triple=transition PATCH:/api/v1/users/{id}, statuses 200/200/200;transition PATCH:/api/v1/users/{id}, statuses 200/200/200;
-20:33:48 ak-vuln-seed2 exit=0 det970=1 assembled=3 void=6 evaluated=1585 logins=v:891,a:630,w:646 triple=transition PATCH:/api/v1/users/{id}, statuses 200/200/200;transition PATCH:/api/v1/users/{id}, statuses 200/200/200;
-21:12:12 ak-vuln-seed3 exit=0 det970=1 assembled=3 void=6 evaluated=1560 logins=v:887,a:609,w:644 triple=transition PATCH:/api/v1/users/{id}, statuses 200/200/200;transition PATCH:/api/v1/users/{id}, statuses 200/200/200;

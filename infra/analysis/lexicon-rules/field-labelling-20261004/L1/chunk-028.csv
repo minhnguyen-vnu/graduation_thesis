@@ -1,7 +1,0 @@
-row_id,field,A,B_low,B_high,C
-S400-0007,path:name,,,,name
-S404-0002,body:users[].username,,,,name
-S404-0002,body:users[].uuid,,,,id
-S404-0006,path:target_username,,,,name
-S404-0007,path:target_username,,,,name
-S404-0035,path:selected_user,,,,id

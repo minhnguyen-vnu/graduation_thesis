@@ -1,6 +1,0 @@
-S100-0015,0,,,,resource
-S100-0017,0,,,,resource
-S101-0063,0,,,,create
-S101-0104,1,path:user_email,body:permissions,viewer<developer<manager,
-S102-0001,0,,,,cred
-S102-0003,0,,,,cred

@@ -1,4 +1,0 @@
-regression check start Mon Oct 12 15:21:55 +07 2026
-jar: b2ade76415abaa0c...
-15:26:41 tier1 vuln seed=1 reset=0 expected=200/200/200/1 observed=200/200/200/1 MATCH
-15:31:30 tier1 vuln seed=2 reset=0 expected=200/200/200/1 observed=200/200/200/1 MATCH

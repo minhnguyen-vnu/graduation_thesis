@@ -15,9 +15,7 @@ Trang này giữ thứ tự dựng, lệnh dựng, lệnh kiểm tay và reseed 
 | pyLoad | vá | `pyload-fixed` | `pyload-fixed` `5e2451ab380d` | 8091 | như trên |
 | artifact-keeper | lỗi `e56d3aa7e2` hoặc vá `e64cc5c608` | `artifact-keeper-dev-backend`, `artifact-keeper-dev-db` | `src-backend` `024212a16242`, `postgres:16-alpine` | 8080 | `docs/artifact-keeper-target.md` §3 |
 
-- Image ID đọc ngày 2026-11-11 bằng `docker image inspect`. Dòng 2 của `infra/em-results/m2-wave1-20261108/progress.log`
-  ghi ngày tạo image reports-api (2026-09-09) và vampi-seeded (2026-08-06), khớp hai image trên. Lượt M2 không ghi
-  image của pyLoad và artifact-keeper.
+- Image ID đọc ngày 2026-11-11 bằng `docker image inspect`.
 - Không dựng lại image. Image thiếu thì dựng theo doc của target và ghi ID mới vào bảng này.
 - Reseed, spec và file auth của từng target: bảng Targets trong skill `em-batch`.
 
@@ -84,7 +82,7 @@ curl -s -X POST localhost:8090/thesis/reset; curl -s -X POST localhost:8091/thes
 Mọi lệnh chạy từ `infra/artifact-keeper-target/src`. Đặt:
 
 ```bash
-AKR=/Users/minhnguyen/IdeaProjects/graduational-thesis/infra/em-results/artifactkeeper-20261001
+AKR=/Users/minhnguyen/IdeaProjects/graduation-thesis/infra/em-results/artifactkeeper-20261001
 ```
 
 Bản lỗi. `git status --short` chỉ có hai dòng: `M docker/Dockerfile.backend.dev` (dòng mốc `THESIS`, protoc) và

@@ -1,3 +1,0 @@
-S624-N0044,1,body:ids,,,
-S624-N0075,1,body:ids,path:role_id,,
-S624-N0076,1,body:ids,path:role_id,,

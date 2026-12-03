@@ -1,4 +1,0 @@
-S567-0003,0,,,,create
-S567-0011,0,,,,create
-S567-0012,0,,,,status
-S567-0026,1,path:collaborator,body:permissions|body:owner,read_project<write_project,

@@ -1,4 +1,0 @@
-client
-email
-organization
-user

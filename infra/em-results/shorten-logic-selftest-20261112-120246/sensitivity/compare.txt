@@ -1,7 +1,0 @@
-FAIL  cand-noop-decoy-cmdline-only-jar-differs     full command lines differ only in the jar path
-FAIL  cand-noop-decoy-schema-lines-identical       3 schema-only lines, first diff line 1: 'Stateful-authorization transition candidate PUT:/permissions/{username} score 0.5455 userParam true reducedRoleValues 5' vs 'Stateful-authorization model tables: op 166 role 45 victim 25 low 8 high 9'
-INFO  cand-noop-decoy-aa                           DC twice: identical (45 lines)
-FAIL  cand-noop-decoy-trace-identical              25 stateful lines; first diff line 1: 'Stateful-authorization transition candidate PUT:/permissions/{username} score 0.5455 userParam true reducedRoleValues 5' vs 'Stateful-authorization model tables: op 166 role 45 victim 25 low 8 high 9'
-FAIL  cand-noop-decoy-970-same                     970 new False refA True refB True
-FAIL  cand-noop-decoy-path-reached                 '(candidate 2 of' in DC True, in new False
-summary 0/5 checks passed

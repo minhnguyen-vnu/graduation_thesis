@@ -1,6 +1,0 @@
-"row_id","spec_id","method","path","summary","description","param_names","body_field_names","enum_values","annotator","label","rule_id","doubt_token","note","final_label"
-"S118-0001","S118","POST","/authentication/forgotPassword","forgotPassword","","Content-Type;forgotPassword","email","","llm","N","N2","","",""
-"S118-0002","S118","POST","/authentication/register","register","","Content-Type;register","city;companyDescription;companyName;country;date1;date2;date3;email;firstName;lastName;number1;number2;number3;password;phone;state;storage;streetAddress;string1;string2;string3;username;zip","","llm","N","N4","","Dang ky tao tai khoan moi, 'username' cho thay day la tao chu the",""
-"S118-0003","S118","POST","/authentication/setForgotPassword","validates the mail token and set new password","","Content-Type;token","activity;password;token","","llm","N","N2","","",""
-"S118-0004","S118","POST","/authentication/token","authenticate the user and returns the token","","Content-Type;loginUser","password;username","","llm","N","N7","","Lay token dang nhap, gan voi credential/phien nhung la mo dau khong phai ket thuc",""
-"S118-0005","S118","POST","/authentication/validateMailToken","validates the mail token","","Content-Type;token","activity;token","","llm","N","N2","","",""

@@ -1,2 +1,0 @@
-S132-N0024,1,path:idMembership,body:type,,
-S132-N0041,0,,,,resource

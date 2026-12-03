@@ -1,5 +1,0 @@
-row_id,field,A,B_low,B_high,C
-S343-0003,body:username,,,,name
-S345-0007,body:access_rights,perms,,,
-S345-0007,body:apply_policy_id,perms,,,
-S345-0007,body:is_inactive,active,,,

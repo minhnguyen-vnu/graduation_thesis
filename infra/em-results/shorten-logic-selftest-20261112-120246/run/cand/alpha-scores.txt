@@ -1,2 +1,0 @@
-ranked ['POST /permissions/audit 0.5455', 'POST /permissions/export 0.5455', 'POST /permissions/import 0.5455', 'POST /permissions/refresh 0.5455', 'POST /permissions/report 0.5455', 'POST /permissions/rebuild 0.5455', 'POST /permissions/archive 0.5455', 'POST /permissions/purge 0.5455', 'PUT /users/{username}/role 0.2727', 'POST /auth/login 0.2000']
-problems none

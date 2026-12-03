@@ -1,7 +1,0 @@
-C1 PASS old labels -> 53 path, 45 param; sha 535265ea4644 vs jar 535265ea4644
-C2 PASS V0+V1 train/test blocks (45 lines) identical to rank-field.txt; V1 test: thu tu spec: top-1 4/6 = 0.667 | top-3 5/6 = 0.833 | top-8 6/6 = 1.000
-C3 PASS repeat 1 with jar lexicon: hard M1 18/52 (ref 18/52), hard M1any 26/52 (ref 26/52), hard M2 17/174 (ref 17/174), hard M5 4/10182 (ref 4/10182), derived M1 16/52 (ref 16/52), derived M1any 23/52 (ref 23/52), derived M2 17/174 (ref 17/174), derived M5 165/10182 (ref 165/10182)
-C4 PASS rows 10381 unique 10381 T=1 199 providers-with-T 56 ops-with-row 10381
-C5 PASS old rows 768 in 44 specs; not found in round-4 spec of same id: 0 []
-C11 PASS tier1 match; tier2 match; tier2b match; airflow match; artifact-keeper top-8 vs AF2 log: match (log 8, mine 8, only-log [], only-mine [])
-ALL PASS

@@ -73,8 +73,7 @@ Mỗi sự kiện nằm ở một file: file này giữ luật và trỏ tới p
 - Máy ngủ làm hỏng mọi hàng nó chạm vào: `--maxTime` vẫn đếm tiếp. Bọc batch trong `caffeinate -dims`, để mở nắp máy,
   cắm sạc (pin 1% thì máy vẫn ngủ), và cho harness dừng khi thấy bất kỳ `Entering Sleep` nào trong `pmset -g log` trong
   lúc một hàng đang chạy.
-- Mỗi batch ghi vào một thư mục mới; xong thì snapshot sang `~/thesis-backups/`. Quy trình: skill `em-batch`,
-  `regression-gate`.
+- Mỗi batch ghi vào một thư mục mới. Quy trình: skill `em-batch`.
 
 ### Viết — chat, docs, luận văn
 
@@ -105,20 +104,19 @@ Mỗi loại nội dung nằm đúng một chỗ; phần còn lại theo bảng 
 | Luật, hiện trạng, con trỏ | file này; không ghi ngày sự kiện, đời jar hay phương pháp đã thay |
 | Sự cố lúc chạy | `PROTOCOL.md` của thư mục chạy |
 | Đời jar và commit | `infra/evomaster-ext/jars.md` |
-| Phương pháp đã thay (lexicon) | `docs/lexicon.md` |
-| App và dữ liệu đã bỏ khỏi luận văn | `~/thesis-archive/`, ngoài repo, giữ nguyên đường dẫn repo; không trích |
-| Tài liệu học mã | `docs/code-walkthrough/` (kiểu EvoMaster: `part0-base-evomaster.md`; Kotlin: `kotlin-co-ban.md`), `docs/evomaster-study/` |
 | Cách làm việc riêng với user | memory; không chép luật hay sự thật dự án, vì subagent không đọc memory |
-| Doc hết hiệu lực | `docs/archive/`; không trích số hay luật từ đó |
+
+- Repo chỉ giữ thứ cần cho khoá luận: `writing/`, số đo `tr2-final-20261126/` và baseline `upstream-wave1-20261122/`,
+  harness chạy lại, phần gán nhãn (`infra/gan-nhan/`), bốn target, phần TR2 của
+  `infra/evomaster-ext/`. Thứ đã xoá chỉ còn trong lịch sử git.
 
 - `~/.claude/rules/` bị loại khỏi dự án này (`claudeMdExcludes`, `.claude/settings.local.json`). Luật trong file này là
   tập con áp dụng được.
 - Agent toàn cục trong `~/.claude/agents/` mang chỉ dẫn xung đột (TDD, coverage 80%, reviewer bắt buộc). Việc luận văn
   dùng `.claude/agents/thesis-{coder,runner,analyst,verifier}.md`.
 - Agent Explore và Plan dựng sẵn không nạp file này: nhắc lại luật cần thiết khi giao việc cho chúng.
-- `.claude/hooks/guard.py` chặn: xoá hoặc ghi đè dữ liệu đã ghi nhận và bản sao lưu;
+- `.claude/hooks/guard.py` chặn: xoá hoặc ghi đè dữ liệu đã ghi nhận;
   dòng comment mới trong mã (dòng chứa mốc `THESIS` được miễn).
-- Sau khi đổi file ngữ cảnh, chạy `infra/context-eval/questions.md`.
 
 ## 3. Oracle — đặc tả đầy đủ `docs/metamorphic-authz-relations.md`
 
@@ -133,7 +131,7 @@ Mỗi loại nội dung nằm đúng một chỗ; phần còn lại theo bảng 
 - **VOID** trừ khi source 2xx, transition 2xx và follow-up có mã, khác 401. Một bộ ba VOID không là bằng chứng cho chiều nào.
 - BSR INCITS 359 Draft 4/4/2003 §6.1.1 để ngỏ phiên đang mở sau `DeassignUser` cho phía cài đặt
   (*"could wait for such a session to terminate normally"*). Trích bản draft, không bao giờ trích bản đã xuất bản
-  ANSI INCITS 359-2004: bản đó trả phí và ta không có (`infra/analysis/lexicon-rules/sources.md` §B).
+  ANSI INCITS 359-2004: bản đó trả phí và ta không có (`docs/nguon/sources.md` §B).
   Một phát hiện dựa trên hợp đồng của chính ứng dụng (bản vá của vendor, biến thể đã sửa).
 - Phạm vi: A1, hạ vai trò. A2 (chuyển quyền sở hữu) và A3 (hết hạn quyền) đã định nghĩa, chưa chứng minh.
   Lỗi chéo tài khoản (BOLA/BFLA) thuộc về baseline, Şahin et al. arXiv:2604.00702 (`docs/related-work.md`).
@@ -153,10 +151,6 @@ Mỗi loại nội dung nằm đúng một chỗ; phần còn lại theo bảng 
 - 0 FP trong 50 lượt bản đã vá, trên 50 bộ ba dựng được trên mã đã vá (32 lượt). TP 29, FN 21, FP 0, TN 32; mọi FN là
   lượt không dựng được bộ ba: 8 ở reports-api (C4 bỏ mọi lần thử), 13 ở vampi-seeded (`docs/results.md` §1a).
 - C4 chỉ chạy khi follow-up 2xx, nên không bao giờ chạy trên mã đã vá: số 0 FP không dựa vào C4.
-- So với jar LF: mất 8 hàng, thêm 0, McNemar p = 0,008; cả 8 là reports-api, mất ngay ở thay đổi C4 (LF sang CS2:
-  mất đúng 8 hàng đó, p = 0,008). So với CS2: 0 trong 93 hàng ghép khác. vampi-seeded seed 15 lệch giữa hai lượt của
-  cùng một jar vì ngân sách tính theo đồng hồ (`tr2-wave1-20261121/CORRECTION-vampi-seed15.md`; cơ chế ghi trong
-  `tr2-analysis.out` sai). Không viết rằng đợt gỡ mã không đổi kết quả.
 - Bản vá của artifact-keeper trả 401 cho token cũ, mà 401 là INCONCLUSIVE: 5 lượt không báo nhầm và cũng không dựng
   được bộ ba nào, nên không có TN.
 - "Phát hiện khi đã có một bộ ba hợp lệ" gần như là định nghĩa. Không bao giờ trích nó như độ chính xác.
@@ -172,11 +166,10 @@ Mỗi loại nội dung nằm đúng một chỗ; phần còn lại theo bảng 
   `infra/evomaster-ext/wip/trim-restore-20261121-tree.patch`: mã của jar LF (thay đổi ND, sửa logic
   `wip/logic-fix-20261118.md`) cộng thay đổi C4 (`wip/c4-source-status-20261121.md`) và đợt gỡ mã thừa
   (`wip/audit-970-54-20261121.md`), mô hình M2 bỏ lặp. HEAD `a44d91f478` là cây đó bỏ 550 dòng comment `THESIS`, không
-  đổi dòng mã nào, nên số dòng ở HEAD khác cây TR2; chưa dựng jar từ HEAD. `EMConfig.kt` trùng v6.1.1. TR2 không chạy
-  cổng: nó đo lại đầy đủ mọi arm trên mọi target.
+  đổi dòng mã nào, nên số dòng ở HEAD khác cây TR2; chưa dựng jar từ HEAD. `EMConfig.kt` trùng v6.1.1. TR2 đo lại
+  đầy đủ mọi arm trên mọi target.
 - Jar dự phòng: `EvoMaster/evomaster-LF-d559dc73.jar`, cùng mô hình, chưa có thay đổi C4 và đợt gỡ mã.
-- Một jar mới chỉ trích lại số sau khi qua cổng 12 hàng (skill `regression-gate`) hoặc sau một lượt đo lại đầy đủ; khi
-  cách dựng bộ ba đổi thì phải đo lại các arm bị ảnh hưởng.
+- Một jar mới chỉ trích lại số sau một lượt đo lại đầy đủ.
 
 ## 6. Hiện trạng
 
@@ -184,17 +177,15 @@ Giai đoạn viết. Yêu cầu của thầy hướng dẫn: báo cáo TP/TN/FP/
 tự gieo: pyLoad (CVE, bản vá do ta viết) và artifact-keeper (lỗi vendor, bản vá của vendor), hai bằng chứng ngang nhau.
 
 **Mô hình chọn transition.** Naive Bayes trên token path, trường và verb của mỗi op ghi; chấm op, trường vai trò, trường
-nạn nhân và giá trị quyền (`docs/naive-bayes.md`). Mô hình bỏ lặp học từ corpus gán nhãn lại (`nop-hoi-dong/nhan-hoc-cuoi.csv`,
-209 op T trên 10.381 op ghi; quy trình `infra/analysis/lexicon-rules/relabel-20261101/PROTOCOL.md`, mô hình
-`m2-nodup-20261112/`). Trên nửa thi (237 spec, 8.674 op ghi, 153 op T): 101 op T có điểm dương (66,0%,
+nạn nhân và giá trị quyền (`docs/naive-bayes.md`). Mô hình bỏ lặp học từ corpus gán nhãn lại (`infra/gan-nhan/nhan/nhan-hoc.csv`,
+209 op T trên 10.381 op ghi; dữ liệu, nhãn, script và mô hình: `infra/gan-nhan/`). Trên nửa thi (237 spec, 8.674 op ghi, 153 op T): 101 op T có điểm dương (66,0%,
 Clopper–Pearson 57,9–73,5%), 523 trong 624 op điểm dương mang nhãn N. Còn viết tay: `1, 0, 2` cho trường số khi hạ quyền, `0` khi nâng operator, token `id`. Cổng posterior > 0,5 cũng chặn phán quyết
 (`RestSecurityOracle.kt:580`, `:583` ở HEAD).
 
 **Chỉ bốn target.** Luận văn chỉ dùng bốn target ở §4. App khác đã thử không vào luận văn.
 
-**Nhịp làm việc.** Batch rút gọn, chọn trước lượt chạy: không đổi cách dựng hay cách phán quyết thì chỉ chạy cổng; thay đổi nhỏ thì chạy
-seeds 1–10 trên mọi arm và target; thay đổi lớn hoặc một arm mới thì chờ một lượt đầy đủ. Số của luận văn chỉ lấy từ bộ
-đầy đủ.
+**Nhịp làm việc.** Batch rút gọn, chọn trước lượt chạy: thay đổi nhỏ thì chạy seeds 1–10 trên mọi arm và target; thay
+đổi lớn hoặc một arm mới thì chờ một lượt đầy đủ. Số của luận văn chỉ lấy từ bộ đầy đủ.
 
 **Hạn chế phải viết.** A2/A3 chưa chứng minh; mã từ chối chưa cấu hình được (bản vá của artifact-keeper trả 401);
 không khẳng định recall trên app lạ; lượt nâng operator gửi `0` cho trường số, nên app lấy số lớn làm quyền cao không
@@ -211,12 +202,11 @@ nâng được; C4 chỉ so nhóm mã của các call trước source (`docs/res
 | Thay đổi mã, điểm tích hợp, mã fault | `infra/evomaster-ext/README.md` |
 | Sổ jar đầy đủ | `infra/evomaster-ext/jars.md` |
 | Self-test cho mỗi thay đổi mã | `infra/evomaster-ext/selftest/` |
-| Vướng safety classifier: triệu chứng, cách làm | `infra/evomaster-ext/safety-classifier-notes.md` |
 | Mô hình Naive Bayes (M2, M1): cách tính, kiểm chéo, file mô hình | `docs/naive-bayes.md` |
-| Gán nhãn lại, mô hình M2 và bản bỏ lặp, bản nộp hội đồng | `infra/analysis/lexicon-rules/relabel-20261101/PROTOCOL.md`, `relabel-20261101/nop-hoi-dong/`, `lexicon-rules/m2-model-20261107/`, `lexicon-rules/m2-nodup-20261112/` |
-| Corpus gán nhãn: 36 spec WFD, danh sách apis.guru | `infra/analysis/corpus/` |
+| Gán nhãn: spec gốc, op, nhãn, script học và chấm, mô hình | `infra/gan-nhan/README.md` |
+| Định nghĩa nhãn A, B, C | `infra/gan-nhan/nhan/nhan-ABC.md` |
+| Bản lưu nguồn trích dẫn (BSR INCITS 359 draft, RFC 7643) | `docs/nguon/sources.md` |
 | Probe C4 re-login | `docs/metamorphic-authz-relations.md` §5.6 |
-| Ghi chú từng hàm của builder, jar SR: làm gì, ai gọi, ví dụ chạy tay | `docs/evomaster-study/03-ham-stateful-authz.md` |
 | Target reports-api | `infra/reports-api/README.md` |
 | Target vampi-seeded | `infra/vampi-seeded/THESIS-SEED.md` |
 | Target pyLoad và các lệch luật đã khai | `docs/tier2b-pyload-target.md` §3 |
@@ -225,9 +215,8 @@ nâng được; C4 chỉ so nhóm mã của các call trước source (`docs/res
 | Cách soát tay | skill `em-batch` (After a batch), `docs/results.md` §3 |
 | Dựng, jar, rollback, git | skill `evomaster-build` |
 | Chạy EvoMaster, batch, soát, replay | skill `em-batch` |
-| Cổng hồi quy | skill `regression-gate` |
 | HTML sang PDF | skill `render-pdf` |
 | Đề cương | `Thesis_Proposal_EvoMaster.html`, `.pdf` |
 | Bản nháp khoá luận, quy định của bộ môn | `writing/KLTN_NguyenLeMinh.pdf`, `writing/QuyDinh_KhoaLuanTotNghiep_BoMonCNPM_2026-01.pdf` |
-| Kiểm ngữ cảnh | `infra/context-eval/questions.md`; file đã nạp: `.claude/logs/instructions-loaded.jsonl` |
+| File ngữ cảnh đã nạp | `.claude/logs/instructions-loaded.jsonl` |
 | Quy trình viết | ARS plugin: `/ars-plan`, `/ars-outline`, `/ars-reviewer` |

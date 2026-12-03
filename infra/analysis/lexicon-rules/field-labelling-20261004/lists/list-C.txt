@@ -1,4 +1,0 @@
-account
-client
-email
-user

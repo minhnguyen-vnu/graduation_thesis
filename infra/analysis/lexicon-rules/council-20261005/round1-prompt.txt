@@ -1,3 +1,0 @@
-Đọc BRIEF.md trong thư mục làm việc và làm đúng việc ở mục "Việc của bạn". Làm độc lập, kỹ, tự kiểm số bằng script.
-Ghi kết quả vào file round1.md trong thư mục làm việc, gồm ba mục: 1. Điểm yếu; 2. Đề xuất; 3. Câu hỏi còn mở.
-Khi xong, trả lời một dòng: đường dẫn file đã ghi.

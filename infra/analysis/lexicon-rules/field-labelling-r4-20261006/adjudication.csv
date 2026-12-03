@@ -1,4 +1,0 @@
-row_id,T,victim,role,order,reason
-S319-N0051,1,body:admin_ids,,,"Cả hai đều đúng T=1 và victim=body:admin_ids, nhưng admin_ids chỉ là danh sách ID người dùng chứ không mang giá trị vai trò (vai trò admin ngầm định như DELETE .../admins/{user}) nên role phải để trống như X."
-S330-N0048,1,path:admin_id,body:privileges,unordered,"Victim đúng là path:admin_id (body:admin_id chỉ là trường của schema admin nên Z thừa và Z bỏ order dù có enum), còn installer là vai trò chuyên biệt không so sánh tuyến tính được với read/helpdesk nên unordered hợp lý hơn chuỗi đầy đủ của Y."
-S330-N0227,1,self,body:privileges,unordered,"Cả ba đều đúng T=1, victim=self, role=body:privileges, nhưng installer không xếp tuyến tính được với read/helpdesk nên hai chuỗi của Y và Z mâu thuẫn nhau đều không đáng tin, chọn unordered như X và nhất quán với S330-N0048."

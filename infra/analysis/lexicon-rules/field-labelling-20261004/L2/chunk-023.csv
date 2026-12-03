@@ -1,8 +1,0 @@
-row_id,field,A,B_low,B_high,C
-S371-0005,path:user-id,,,,id
-S377-0006,body:read,perms,,,
-S377-0006,body:write,perms,,,
-S377-0007,path:key,,,,id
-S377-0008,path:key,,,,id
-S377-0008,body:read,perms,,,
-S377-0008,body:write,perms,,,

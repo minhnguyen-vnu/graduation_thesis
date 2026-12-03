@@ -1,5 +1,0 @@
-PASS  restore-budget-survives      new jar exit 0, stack trace False
-FAIL  restore-budget-per-candidate privilegeRestoreAttempts reset at :572: restores on decoy 0, accepted on true 1, total 1, budget line False
-FAIL  restore-budget-refused-pair  refusedTransitionVictims write at :780 after the restore pass: line False
-PASS  restore-budget-true-fires    970 True
-PASS  restore-budget-old-misses    fixture discriminates: old jar 970 False

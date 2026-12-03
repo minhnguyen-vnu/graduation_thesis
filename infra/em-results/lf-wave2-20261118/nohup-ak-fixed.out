@@ -1,5 +1,0 @@
-07:12:46 START ak arm=fixed seeds=1 2 3 maxTime=1200s jar=LF-d559dc73 (D1 off, no flag)
-07:51:02 ak-fixed-seed1 exit=0 det970=0 assembled=0 void=10 evaluated=1514 logins=v:875,a:601,w:644 triple=none
-08:28:53 ak-fixed-seed2 exit=0 det970=0 assembled=0 void=10 evaluated=1586 logins=v:887,a:628,w:646 triple=none
-09:07:24 ak-fixed-seed3 exit=0 det970=0 assembled=0 void=10 evaluated=1566 logins=v:879,a:610,w:645 triple=none
-09:07:24 DONE ak arm=fixed det970 per seed: 1:0 2:0 3:0 

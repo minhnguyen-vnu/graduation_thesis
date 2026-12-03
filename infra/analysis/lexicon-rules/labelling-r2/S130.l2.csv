@@ -1,2 +1,0 @@
-"row_id","spec_id","method","path","summary","description","param_names","body_field_names","enum_values","annotator","label","rule_id","doubt_token","note","final_label"
-"S130-0001","S130","POST","/auth","","Request Authentication Token","client_id;client_secret","","","llm","N","N2","","",""

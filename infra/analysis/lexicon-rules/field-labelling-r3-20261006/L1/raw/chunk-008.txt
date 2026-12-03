@@ -1,7 +1,0 @@
-S201-0003,0,,,,status
-S201-0004,0,,,,create
-S201-0007,0,,,,cred
-S201-0044,0,,,,cred
-S204-0001,0,,,,create
-S204-0006,0,,,,create
-S204-0008,1,path:organizerKey,body:productType,,

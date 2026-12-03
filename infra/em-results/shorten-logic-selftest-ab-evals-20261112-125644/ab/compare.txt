@@ -1,6 +1,0 @@
-PASS  gaps-array-body-cmdline-only-jar-differs     full command lines differ only in the jar path
-PASS  gaps-array-body-schema-lines-identical       2 schema-only lines, first diff none
-INFO  gaps-array-body-aa                           DC twice: identical (24 lines)
-PASS  gaps-array-body-trace-identical              24 stateful lines; first diff none
-PASS  gaps-array-body-970-same                     970 new False refA False refB False
-summary 4/4 checks passed

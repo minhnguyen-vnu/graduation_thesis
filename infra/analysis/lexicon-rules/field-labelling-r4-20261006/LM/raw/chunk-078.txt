@@ -1,2 +1,0 @@
-S108-N0009,1,path:username,body:admin|body:restricted,,
-S108-N0029,1,path:username,,,

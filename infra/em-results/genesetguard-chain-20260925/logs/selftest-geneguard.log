@@ -1,7 +1,0 @@
-jar a6839ada5b839465
-PASS  pf-baseline-crashes  (jar PF, Airflow: JsonParseException trong setAllRoleFieldsTo)
-PASS  airflow-exit-0  (Airflow seed 1 chay het, exit 0)
-PASS  airflow-no-abrupt-end  (khong co dong 'terminated abruptly')
-PASS  airflow-restore-reached  (RestSecurityBuilder.kt setAllRoleFieldsTo/trySetFromStringValue: 3 dong Privilege-restore)
-PASS  tier1-970  (Tier-1 ban loi seed 1 van no 970)
-PASS  tier1-fixed-no-970  (Tier-1 ban da va seed 1 khong co 970)

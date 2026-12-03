@@ -1,9 +1,0 @@
-row_id,field,A,B_low,B_high,C
-S617-0035,body:mode,role,r,rw,
-S617-0035,body:scope_value,,,,name
-S617-0036,body:mode,role,r,rw,
-S617-0036,body:scope_value,,,,name
-S620-0021,body:groupid,role,,,
-S620-0022,path:id,,,,id
-S620-0023,path:id,,,,id
-S620-0023,body:groupid,role,,,

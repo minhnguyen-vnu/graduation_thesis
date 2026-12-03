@@ -2,18 +2,16 @@
 
 Mô hình hiện tại là mô hình bỏ lặp (jar `ND` từ 2026-11-13, jar `LF` từ 2026-11-18, jar `TR2` từ 2026-11-22). Nó là M2 học lại với một thay đổi: `f:` chỉ lấy từ tên
 trường query và body, vì tên tham số path đã nằm trong `p:` và trước đây bị cộng hai lần. Cùng công thức, cùng corpus
-`nop-hoi-dong/nhan-hoc-cuoi.csv` (209 op T trên 10.381 op ghi); chỉ bảng `op` khác M2. File:
-`infra/analysis/lexicon-rules/m2-nodup-20261112/` (`derive_nodup.py`, `stateful-authz-model.csv`, sha256
-`dcc77b59ed0f…`). M2 (`m2-model-20261107/`, sha256 `b2deef150bf8…`) học từ cùng corpus với công thức và mã của M1.
+`infra/gan-nhan/nhan/nhan-hoc.csv` (209 op T trên 10.381 op ghi); chỉ bảng `op` khác M2. Dữ liệu, nhãn, script và
+mô hình (sha256 `dcc77b59ed0f…`): `infra/gan-nhan/`. M2 (sha256 `b2deef150bf8…`) học từ cùng corpus với công thức và mã của M1.
 Số đo trên nửa thi: `docs/results.md` §7. Phần còn lại của file tả M1, mô hình trong jar `P2e` và `P2f`.
 
 Builder chọn transition, trường vai trò, trường nạn nhân và giá trị quyền bằng mô hình Naive Bayes. M1 rút từ nhãn
-vòng 4 (10.381 op ghi, 230 API) và thay bộ từ vựng 53 + 45 từ của jar `L` tới `AF2` (`docs/lexicon.md`) cùng các danh
+vòng 4 (10.381 op ghi, 230 API) và thay bộ từ vựng 53 + 45 từ của jar `L` tới `AF2` cùng các danh
 sách viết tay. Kiểm chéo theo nhà cung cấp: op transition thật (op T) đứng đầu ở 16–18, trong 4 đầu ở 21–25 của 47 spec
 test. 47 spec này đã bị nhìn nhiều lần khi chọn mô hình, nên mọi số kiểm chéo là số thăm dò. Đổi lexicon sang M1 và M1
 sang M2 không mất phát hiện 970 nào; M2 sang mô hình bỏ lặp mất 2 trong 98 hàng, p = 0,5 (`docs/results.md` §6).
 
-Thiết kế, mọi lựa chọn bị loại và số đo đầy đủ: `infra/evomaster-ext/wip/p2-design-20261012.md`.
 
 ## 1. Mô hình quyết định gì
 
@@ -39,7 +37,7 @@ chối.
 - Chỉ giữ dấu hiệu có mặt ở mục dương của ít nhất 2 nhà cung cấp.
 - Dấu hiệu của op: `p:` token path, `f:` token tên lá của tham số và trường thân, `v:` verb. Từ mô hình bỏ lặp, `f:`
   bỏ tham số path. Token: cắt ký tự không chữ-số, tách camelCase, chữ thường, bỏ token toàn số và token dưới 4 ký tự.
-  Jar `ND` tách bằng vòng duyệt ký tự thay regex, cho cùng kết quả (`infra/evomaster-ext/wip/nodup-tokens-20261113.md`).
+  Jar `ND` tách bằng vòng duyệt ký tự thay regex, cho cùng kết quả.
 
 Chạy tay trên pyLoad, trọng số lấy từ `stateful-authz-model.csv`:
 
@@ -57,7 +55,7 @@ Chạy tay trên pyLoad, trọng số lấy từ `stateful-authz-model.csv`:
 | | `v:POST` | −0,465 | **−4,581**, không phải transition |
 
 Trên `AF2`, từ lexicon `name` (0,08) khớp `pack_name`, nên oracle `AF2` coi `edit_package` là transition và không
-chấm bộ ba trên nó (`em-results/p2e-continue-20261013/af2-41-vs-38.md`). Trên `P2e` op này dưới cổng và được chấm.
+chấm bộ ba trên nó. Trên `P2e` op này dưới cổng và được chấm.
 
 ## 3. Dữ liệu và kiểm chéo
 
@@ -80,15 +78,14 @@ sách viết tay 117; Naive Bayes so với RF p = 0,065–0,27.
 
 - Hạng của transition thật trong các op dựng được bộ ba: 1 trên 1 ở reports-api và vampi-seeded, 1 trên 3 ở pyLoad
   dưới M1, M2 và mô hình bỏ lặp; ở artifact-keeper 4 trên 7 (M1), 4 trên 5 (M2), 3 trên 4 (bỏ lặp)
-  (`m2-model-20261107/compare_targets.out`, `m2-nodup-20261112/compare_targets_nodup.out`).
+  (mô hình bỏ lặp: `infra/gan-nhan/ket-qua/target.txt`).
 - Số 970 và FP theo jar TR2: `docs/results.md` §1.
 
 ## 5. File mô hình
 
 `core/src/main/resources/stateful-authz-model.csv` (sha256 `9a7a7749…`), cột `table,feature,weight`. Bảng `op`
 (166 dấu hiệu), `role` (45), `victim` (25), mỗi bảng một dòng `__prior__`; `low` (8), `high` (9), `lowstr` (3),
-`highstr` (1). Sinh bằng `infra/analysis/lexicon-rules/p2-model-20261012/derive_model.py`; `check_model.py` 8/8:
-sinh lại trùng từng byte, trọng số bằng script đo, `low`/`high` khớp `field-ranking-20261007/rankings/RK.csv`.
+`highstr` (1). Đây là M1, file và script của M1 không còn trong repo.
 
 ## 6. Còn viết tay và hạn chế
 
@@ -100,4 +97,3 @@ sinh lại trùng từng byte, trọng số bằng script đo, `low`/`high` kh�
 - Giả định độc lập sai với các token đi cùng nhau (`user`, `username`, `email`, `password`); mô hình chỉ cộng dấu hiệu
   có mặt.
 - Trần B1 khoảng 23–25/47: transition chỉ có DELETE, vai trò là id hoặc tên của object role, số không enum, object.
-- Hạn chế khác của thiết kế: `wip/p2-design-20261012.md` §10.

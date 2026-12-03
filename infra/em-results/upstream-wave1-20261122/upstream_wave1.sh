@@ -1,7 +1,7 @@
 #!/usr/bin/env zsh
 set -u
 export PATH=/usr/bin:/bin:/usr/sbin:/sbin:$PATH
-THESIS=/Users/minhnguyen/IdeaProjects/graduational-thesis
+THESIS=/Users/minhnguyen/IdeaProjects/graduation-thesis
 E=$THESIS/infra/em-results
 JAR=/Users/minhnguyen/IdeaProjects/EvoMaster-upstream/evomaster-upstream-master-b6307c2d.jar
 WANT=b6307c2dd247caaf

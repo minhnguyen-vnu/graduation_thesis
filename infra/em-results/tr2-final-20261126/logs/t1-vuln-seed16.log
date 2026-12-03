@@ -8,7 +8,7 @@
 
                     [0m
 * EvoMaster version: 6.1.1
-* Loading configuration file from: /Users/minhnguyen/IdeaProjects/graduational-thesis/infra/em-config/reports-auth.yaml
+* Loading configuration file from: /Users/minhnguyen/IdeaProjects/graduation-thesis/infra/em-config/reports-auth.yaml
 * [31mWARNING: You are doing Black-Box testing, but you did not specify the 'problemType'. The system will default to RESTful API testing.[0m
 * [31mWARNING: [33mYou are modifying the value of some internal settings. In general, this is not recommended, especially if it is first time you use EvoMaster, unless you are an experienced user. Involved features: [bbSwaggerUrl, bbTargetUrl, extraPhaseBudgetPercentage, seed, useExperimentalOracles]. Especially for beginners, you should only modify the 'important' settings:[0m[34m [base, blackBox, configPath, dtoForRequestPayload, endpointExclude, endpointFocus, endpointPrefix, endpointTagFilter, fieldsToSkipInAssertions, header0, header1, header2, maxTestsPerTestSuite, maxTime, outputFilePrefix, outputFileSuffix, outputFolder, outputFormat, overlay, overlayFileSuffixes, overlayLenient, overrideOpenAPIUrl, prematureStop, ratePerMinute, schema, sutControllerHost, sutControllerPort, testTimeout].[0m[33m For more information, see the documentation at:[0m[34m https://github.com/WebFuzzing/EvoMaster/blob/master/docs/options.md[0m[0m
 * Initializing...
@@ -636,7 +636,7 @@
 * Phase 'SECURITY' has timed out after 90 seconds. If you can run the fuzzing for longer, next time you might want to either increase 'maxTime' (150s) or 'extraPhaseBudgetPercentage' (0.6)
 * Phase SECURITY lasted: 0h 1m 38s
 * Starting phase WRITE_OUTPUT
-* Going to save 55 tests to /Users/minhnguyen/IdeaProjects/graduational-thesis/infra/em-results/tr2dbg-wave1-20261126/tests/t1-vuln-seed16
+* Going to save 55 tests to /Users/minhnguyen/IdeaProjects/graduation-thesis/infra/em-results/tr2dbg-wave1-20261126/tests/t1-vuln-seed16
 * Potential faults: 0
 * Successfully executed (HTTP code 2xx) 8 endpoints out of 9 (89%)
 * Phase WRITE_OUTPUT lasted: 0h 0m 0s

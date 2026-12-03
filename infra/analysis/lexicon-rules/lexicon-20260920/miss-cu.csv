@@ -1,8 +1,0 @@
-"row_id","method","path"
-"S107-0025","POST","/organizations/invitations"
-"S107-0031","PUT","/organizations/users/{user}"
-"S107-0035","POST","/scores/{score}/collaborators"
-"S116-0049","DELETE","/attributecategories/{webId}/securityentries/{name}"
-"S116-0107","POST","/eventframes/{webId}/securityentries"
-"S116-0153","DELETE","/tables/{webId}/securityentries/{name}"
-"S131-0101","DELETE","/v1/users/{id}/relationships/visibleApps"

@@ -1,3 +1,0 @@
-"row_id","spec_id","method","path","summary","description","param_names","body_field_names","enum_values","annotator","label","rule_id","doubt_token","note","final_label"
-"S135-0001","S135","POST","/checkCode","Check verification code","Checks the user's emailed code is valid. If this returns success=true, you can safely assume the user you are interacting with is the owner of that email address.","","code;email","","","","","","",""
-"S135-0002","S135","POST","/sendCode","Send verification code","This request send's a code to the given email address, which should be returned to check it is correct.","","email","","","","","","",""

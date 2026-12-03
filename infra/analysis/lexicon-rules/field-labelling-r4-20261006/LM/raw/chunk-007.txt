@@ -1,9 +1,0 @@
-S330-N0184,0,,,,def
-S330-N0185,0,,,,def
-S330-N0186,0,,,,def
-S330-N0187,0,,,,def
-S330-N0189,0,,,,def
-S330-N0227,1,self,body:privileges,read<helpdesk<installer<write<admin,
-S330-N0228,0,,,,cred
-S330-N0229,0,,,,cred
-S330-N0252,0,,,,nonuser

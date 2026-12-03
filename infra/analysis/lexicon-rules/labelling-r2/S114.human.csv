@@ -1,3 +1,0 @@
-"row_id","spec_id","method","path","summary","description","param_names","body_field_names","enum_values","annotator","label","rule_id","doubt_token","note","final_label"
-"S114-0003","S114","POST","/1.1/workgroups/{workgroup_id}/projects/{project_id}/teammembers","Invite a team member or all the members of team template for the specific project.","Invite a team member or all the members of team template for the specific project.","project_id;workgroup_id","role_id;team_template_id;user_id","","human","N","N6","","",""
-"S114-0024","S114","POST","/v1/workgroups/{workgroup_id}/projects/{project_id}/teammembers","Deprecated, please use 1.1 Version","Deprecated, please use 1.1 Version","project_id;workgroup_id","role_id;user_id","","human","N","N5","","",""

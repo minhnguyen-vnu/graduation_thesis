@@ -1,9 +1,0 @@
-row_id,field,A,B_low,B_high,C
-S537-0003,path:key_id,,,,id
-S537-0003,body:capabilities,perms,unordered,,
-S537-0003,body:channels,perms,,,
-S537-0004,path:key_id,,,,id
-S538-0001,query:authorizableId,,,,name
-S538-0001,query:changelog,perms,,,
-S538-0026,path:authorizableId,,,,name
-S538-0030,query:addMembers,,,,name

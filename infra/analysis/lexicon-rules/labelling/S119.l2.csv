@@ -1,2 +1,0 @@
-"row_id","spec_id","method","path","summary","description","param_names","body_field_names","enum_values","annotator","label","rule_id","doubt_token","note","final_label"
-"S119-0001","S119","POST","/api/v1/exposed/{exposed_app_action_id}/execute/","Execute App Action Endpoint","Give us a plain english description of exact action you want to do. There should be dynamically generated documentation for this endpoint for each action that is exposed.","exposed_app_action_id","instructions;preview_only","","l2","N","N2","","",""

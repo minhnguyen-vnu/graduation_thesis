@@ -13,7 +13,7 @@ You are the only agent that uses the machine for heavy work.
 
 - Apply only a patch the task names as approved by the user. Never edit source by hand.
 - Every batch writes to a new folder under `infra/em-results/`.
-- Never edit `CLAUDE.md`, `docs/`, memory or recorded data. Never commit or push.
+- Never edit `CLAUDE.md`, memory or recorded data. Never commit or push.
 - Report what the scripts printed. Judging the result is the verifier's job.
 
 ## Report

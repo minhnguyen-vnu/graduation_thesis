@@ -1,7 +1,7 @@
 # pyLoad CVE-2026-41133: a real, third-party stateful-authorization bug
 
-> Numbers: `docs/results.md` §1, §4 (jar TR2). The other target with a bug we did not write:
-> `docs/artifact-keeper-target.md`.
+> Numbers: `infra/em-results/tr2-final-20261126/` (jar TR2). The other target with a bug we did not write:
+> `infra/artifact-keeper-target/README.md`.
 >
 > Setup facts: `/api/*` answers an authorization failure with **401** (INCONCLUSIVE), `/json/*` with **403**, so
 > guard endpoints come from `/json/*`. Runs use `infra/pyload-cve/openapi-merged.json` (104 paths, 107 operations)
@@ -50,7 +50,7 @@ Both images are built from the **same** upstream release, `0.5.0b3.dev97`. Accou
 victim, `superadmin` the operator, both ADMIN) are seeded at image build time by `seed_users.py`; these are the
 roles of the hand ground truth (`verify_ground_truth.sh`). `pyload-auth.yaml` also lists pyLoad's own ADMIN `pyload`,
 and the inferred builder picks its own pair: victim `pyload`, operator `alice` in the recorded runs
-(`docs/results.md` §4).
+(`infra/em-results/tr2-final-20261126/`).
 Between runs they are restored over HTTP by the injected `/thesis/reset` endpoint (deviation 4).
 
 **Five** deviations from a plain out-of-the-box run. Each must be stated in the write-up; none of
@@ -108,7 +108,7 @@ this target would have been unusable.
 
 ## 5. Result
 
-Numbers: `docs/results.md` §1, §4 (jar TR2). The builder before the changes below missed this bug. Five builder changes
+Numbers: `infra/em-results/tr2-final-20261126/` (jar TR2). The builder before the changes below missed this bug. Five builder changes
 let the tool find it: role and victim binding on query parameters, ranked role values with numeric fallbacks, POST as
 a fallback source, the C4 re-login probe, and retries over operator and value. They were written while running this
 target, so pyLoad is a development target, like artifact-keeper.

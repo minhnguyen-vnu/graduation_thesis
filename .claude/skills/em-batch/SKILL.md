@@ -15,7 +15,7 @@ description: Run EvoMaster black-box against the thesis targets, one run or a ba
 | artifact-keeper | :8080, commit `e56d3aa7e2` | :8080, vendor patch `e64cc5c608` | `infra/em-results/artifactkeeper-20261001/reseed.sh full` | `file://…/infra/em-results/tr2-wave2-20261121/openapi-trimmed.json` | `infra/em-results/tr2-wave2-20261121/artifactkeeper-auth-proxied.yaml` |
 
 Build and start: `infra/reports-api/README.md`, `infra/vampi-seeded/THESIS-SEED.md`,
-`docs/tier2b-pyload-target.md` §3, `docs/artifact-keeper-target.md` §3. Port 5000 is taken by macOS AirPlay.
+`infra/pyload-cve/README.md` §3, `infra/artifact-keeper-target/README.md` §3. Port 5000 is taken by macOS AirPlay.
 artifact-keeper also listens on :8080: stop the reports-api vulnerable container first. One artifact-keeper variant
 runs at a time; switching commits needs the full reseed (it wipes the database volume).
 
@@ -82,4 +82,4 @@ fault codes.
 1. Audit the emitted tests: `python3 infra/em-results/audit970_seeded.py <folder>/tests/* > <folder>/audit970.out`.
    Revalidate the checker on broken copies if the parser changed. pyLoad (session cookie) is not parseable.
 2. Integrity: no 970 without an assembled triple; log counts equal the CSV.
-3. Update `docs/results.md` in place, naming the jar. Run incidents stay in the folder's `PROTOCOL.md`.
+3. Run incidents stay in the folder's `PROTOCOL.md`; every number names its jar.

@@ -12,7 +12,7 @@ You answer one question. You do not change code, targets or recorded data.
 - Light commands only: Python or grep over files, web lookups. No mvn, Docker, pytest or EvoMaster runs.
 - A file over 100 KB is never read whole. Convert it (`pdftotext`), search it (`grep -n`, Python), and read only
   the matching lines plus the lines around them. Say in the report which lines you read and which you did not.
-- Never edit `CLAUDE.md`, `docs/`, memory, EvoMaster source or `infra/em-results/`.
+- Never edit `CLAUDE.md`, memory, EvoMaster source or `infra/em-results/`.
 
 ## Evidence
 

@@ -2,7 +2,7 @@
 
 Code: `/Users/minhnguyen/IdeaProjects/EvoMaster`, branch `stateful-authz-oracle` on tag `v6.1.1`
 (commit `46b99c57f273648389d61614ce660a12e8aa06f3`). The contribution is `git diff v6.1.1..HEAD`.
-Results: `docs/results.md`. Build, jars, rollback: skill `evomaster-build`. Running: skill `em-batch`.
+Results: `infra/em-results/tr2-final-20261126/`. Build, jars, rollback: skill `evomaster-build`. Running: skill `em-batch`.
 
 ## 1. What changed
 

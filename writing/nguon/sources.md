@@ -11,7 +11,7 @@ Hai nguồn, chín phạm trù. Mọi trích dẫn dưới đây được lấy 
 | Kết quả | `ok`, 180665 bytes, 5827 dòng |
 | sha256 | `df799c112a3fa5be3c0fe054c08b1f4eb5d07590c4c8343a014c4537bf638ae3` |
 | Mở lúc | 2026-09-16 22:33:27 +07 (mtime file tải về; `date` lúc bắt đầu phiên: `2026-09-16 22:32:30 +07`) |
-| Bản lưu | `docs/nguon/rfc7643.txt` |
+| Bản lưu | `writing/nguon/rfc7643.txt` |
 | Tiêu đề | `Internet Engineering Task Force (IETF)`, `Request for Comments: 7643`, `Category: Standards Track`, `RFC 7643  SCIM Core Schema  September 2015` (dòng 1348) |
 | §4.1 | dòng 1021 `4.1.  "User" Resource Schema`; §4.1.1 dòng 1028; §4.1.2 dòng 1239 |
 
@@ -90,7 +90,7 @@ Không mua bản chuẩn. Dưới đây dùng **một tài liệu khác**, nói 
 | Kết quả | `200 852839 b'%PDF-1.3'` |
 | sha256 | `c18e4a77b004123b54c730a2c9433a4e12b09b394c05487b0a9967569a0c842e` |
 | Mở lúc | 2026-09-16 22:35:21 +07 (mtime file tải về) |
-| Bản lưu | `docs/nguon/nist-bsr-incits-359-draft-2003-04-04.pdf` |
+| Bản lưu | `writing/nguon/nist-bsr-incits-359-draft-2003-04-04.pdf` |
 | Trang bìa (trang 1) | `DRAFT - 4/4/2003`; `BSR / INCITS 359`; `American National Standard for Information Technology – Role Based Access Control`; `Secretariat / Information Technology Industry Council (ITI)`; `Approved (TO COME)`; `For comments and questions about this document, contact Rick Kuhn: kuhn@nist.gov` |
 
 **Khác với ANSI INCITS 359-2004 thế nào.** Đây là bản dự thảo đề ngày 4/4/2003, chạy tiêu đề `DRAFT - 4/4/2003`

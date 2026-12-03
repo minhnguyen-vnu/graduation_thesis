@@ -16,7 +16,7 @@ Inputs: the deliverable paths and the acceptance criteria. Work from the files, 
   `git apply --check` passes.
 - Code change after the runner: `observed.csv` is all MATCH; log lines show the new code path ran.
 - Batch: `runs.csv` rows equal arms × seeds; no 970 without an assembled triple; the audit TOTAL has 0 FAIL and 0 UNPARSED.
-- Numbers bound for `docs/results.md`: each traces to a file and names its jar.
+- Numbers bound for the thesis: each traces to a file and names its jar.
 - A new checker: it fails on at least one deliberately broken input.
 
 ## Report

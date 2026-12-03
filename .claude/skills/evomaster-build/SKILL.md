@@ -35,7 +35,7 @@ unzip -p <jar> 'org/evomaster/core/EMConfig*.class' | strings | grep -o "statefu
 
 | Jar | Commit | Use |
 |---|---|---|
-| `evomaster-TR2-3beccb00.jar` | `9e779c15dd` + `wip/trim-restore-20261121-tree.patch` (same code as HEAD `a44d91f478`, which drops the `THESIS` comments; the LF tree plus the C4 change `wip/c4-source-status-20261121.md` and the code cleanup `wip/audit-970-54-20261121.md`); model as ND | every current number from 2026-11-22 (`docs/results.md`); no reset, declared transition or D1 |
+| `evomaster-TR2-3beccb00.jar` | `9e779c15dd` + `wip/trim-restore-20261121-tree.patch` (same code as HEAD `a44d91f478`, which drops the `THESIS` comments; the LF tree plus the C4 change `wip/c4-source-status-20261121.md` and the code cleanup `wip/audit-970-54-20261121.md`); model as ND | every current number from 2026-11-22 (`infra/em-results/tr2-final-20261126/`); no reset, declared transition or D1 |
 | `evomaster-LF-d559dc73.jar` | `9e779c15dd` + the logic-fix tree (not committed, patch no longer kept; `THESIS` comments, the ND change and the logic fix of builder and oracle, `wip/logic-fix-20261118.md`); model as ND | fallback; quoted 2026-11-18 to 11-22 |
 
 The filename carries the first 8 hex digits of the jar's sha256. Every other jar: `infra/evomaster-ext/jars.md`.

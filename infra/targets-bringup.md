@@ -11,9 +11,9 @@ Trang này giữ thứ tự dựng, lệnh dựng, lệnh kiểm tay và reseed 
 | reports-api | vá | `reports-api-fixed` | cùng image, `APP_SECURITY_STATEFUL_ROLE_CHECK=true` | 8081 | như trên |
 | vampi-seeded | lỗi | `vampi-seeded` | `vampi-seeded:latest` `7ba9a98ac50e`, `statefulrolecheck=0` | 5002 | `infra/vampi-seeded/THESIS-SEED.md` |
 | vampi-seeded | vá | `vampi-seeded-fixed` | cùng image, `statefulrolecheck=1` | 5003 | như trên |
-| pyLoad | lỗi | `pyload-vuln` | `pyload-vuln` `25451c1a1bd6` | 8090 | `docs/tier2b-pyload-target.md` §3 |
+| pyLoad | lỗi | `pyload-vuln` | `pyload-vuln` `25451c1a1bd6` | 8090 | `infra/pyload-cve/README.md` §3 |
 | pyLoad | vá | `pyload-fixed` | `pyload-fixed` `5e2451ab380d` | 8091 | như trên |
-| artifact-keeper | lỗi `e56d3aa7e2` hoặc vá `e64cc5c608` | `artifact-keeper-dev-backend`, `artifact-keeper-dev-db` | `src-backend` `024212a16242`, `postgres:16-alpine` | 8080 | `docs/artifact-keeper-target.md` §3 |
+| artifact-keeper | lỗi `e56d3aa7e2` hoặc vá `e64cc5c608` | `artifact-keeper-dev-backend`, `artifact-keeper-dev-db` | `src-backend` `024212a16242`, `postgres:16-alpine` | 8080 | `infra/artifact-keeper-target/README.md` §3 |
 
 - Image ID đọc ngày 2026-11-11 bằng `docker image inspect`.
 - Không dựng lại image. Image thiếu thì dựng theo doc của target và ghi ID mới vào bảng này.
@@ -93,7 +93,7 @@ git log -1 --format=%h          # e56d3aa7
 bash $AKR/handcheck-clean.sh    # xoá volume DB, dựng postgres + backend, bootstrap tài khoản, chạy bộ ba bằng tay
 ```
 
-So các dòng `[B]` tới `[F]` với cột Bản lỗi của bảng §4 trong `docs/artifact-keeper-target.md`.
+So các dòng `[B]` tới `[F]` với cột Bản lỗi của bảng §4 trong `infra/artifact-keeper-target/README.md`.
 
 Sang bản vá:
 

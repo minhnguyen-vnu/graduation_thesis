@@ -35,7 +35,7 @@ Mỗi sự kiện nằm ở một file: file này giữ luật và trỏ tới p
   mỗi kiểm tra phải có khả năng trượt. Test nêu tên những dòng mã mới mà nó chạy qua. Test nằm trong repo luận văn:
   không bao giờ nằm trong cây mã EvoMaster, không bao giờ nằm trong bản vá.
 - **Mã ta thêm vào không mang comment**, ở mọi ngôn ngữ: không `//`, `/* */`, `#`, KDoc, Javadoc, docstring.
-  Giải thích nằm ở chat, commit message hoặc `docs/`. Comment của upstream giữ nguyên. Không để lại debug print.
+  Giải thích nằm ở chat hoặc commit message. Comment của upstream giữ nguyên. Không để lại debug print.
 - Viết theo mã upstream xung quanh. Không bao giờ chạy formatter (ktlint, google-java-format, black) lên file upstream.
 - Xử lý lỗi tường minh: một lượt chạy hỏng phải hiện ra thành một hàng hỏng, không bao giờ thành im lặng.
 - Khi một kiểm tra trượt, sửa phần cài đặt. Chỉ đổi kỳ vọng khi có bằng chứng rằng kỳ vọng đó sai.
@@ -118,7 +118,7 @@ Mỗi loại nội dung nằm đúng một chỗ; phần còn lại theo bảng 
 - `.claude/hooks/guard.py` chặn: xoá hoặc ghi đè dữ liệu đã ghi nhận;
   dòng comment mới trong mã (dòng chứa mốc `THESIS` được miễn).
 
-## 3. Oracle — đặc tả đầy đủ `docs/metamorphic-authz-relations.md`
+## 3. Oracle — đặc tả đầy đủ ở Chương 3 (`writing/latex/chapters/chapter3.tex`)
 
 - **MR-A1.** Một thao tác ghi đòi hỏi đúng quyền bị gỡ, đã quan sát thấy ALLOWED, phải thành DENIED sau khi quyền đó bị
   gỡ, với cùng thông tin đăng nhập trước lúc gỡ. Quan hệ không phải là tính đơn điệu: quyền truy cập của tài khoản vừa
@@ -131,12 +131,12 @@ Mỗi loại nội dung nằm đúng một chỗ; phần còn lại theo bảng 
 - **VOID** trừ khi source 2xx, transition 2xx và follow-up có mã, khác 401. Một bộ ba VOID không là bằng chứng cho chiều nào.
 - BSR INCITS 359 Draft 4/4/2003 §6.1.1 để ngỏ phiên đang mở sau `DeassignUser` cho phía cài đặt
   (*"could wait for such a session to terminate normally"*). Trích bản draft, không bao giờ trích bản đã xuất bản
-  ANSI INCITS 359-2004: bản đó trả phí và ta không có (`docs/nguon/sources.md` §B).
+  ANSI INCITS 359-2004: bản đó trả phí và ta không có (`writing/nguon/sources.md` §B).
   Một phát hiện dựa trên hợp đồng của chính ứng dụng (bản vá của vendor, biến thể đã sửa).
 - Phạm vi: A1, hạ vai trò. A2 (chuyển quyền sở hữu) và A3 (hết hạn quyền) đã định nghĩa, chưa chứng minh.
-  Lỗi chéo tài khoản (BOLA/BFLA) thuộc về baseline, Şahin et al. arXiv:2604.00702 (`docs/related-work.md`).
+  Lỗi chéo tài khoản (BOLA/BFLA) thuộc về baseline, Şahin et al. arXiv:2604.00702 (Chương 2).
 
-## 4. Số hiện tại — jar TR2, bộ `tr2-final-20261126/`; chi tiết, nguồn và dè dặt trong `docs/results.md`
+## 4. Số hiện tại — jar TR2, bộ `infra/em-results/tr2-final-20261126/`
 
 | Target | Lỗi | 970 nổ, bản lỗi | FP, bản vá |
 |---|---|---|---|
@@ -149,7 +149,7 @@ Mỗi loại nội dung nằm đúng một chỗ; phần còn lại theo bảng 
   hàng artifact-keeper); đếm bằng `tr2_counts.py` (`tr2-counts.out`), chi tiết từng seed `tr2_details.py`
   (`tr2-details.out`). File nào chép từ thư mục nào: `PROTOCOL.md` của thư mục đó.
 - 0 FP trong 50 lượt bản đã vá, trên 50 bộ ba dựng được trên mã đã vá (32 lượt). TP 29, FN 21, FP 0, TN 32; mọi FN là
-  lượt không dựng được bộ ba: 8 ở reports-api (C4 bỏ mọi lần thử), 13 ở vampi-seeded (`docs/results.md` §1a).
+  lượt không dựng được bộ ba: 8 ở reports-api (C4 bỏ mọi lần thử), 13 ở vampi-seeded (`tr2-details.out`).
 - C4 chỉ chạy khi follow-up 2xx, nên không bao giờ chạy trên mã đã vá: số 0 FP không dựa vào C4.
 - Bản vá của artifact-keeper trả 401 cho token cũ, mà 401 là INCONCLUSIVE: 5 lượt không báo nhầm và cũng không dựng
   được bộ ba nào, nên không có TN.
@@ -177,7 +177,7 @@ Giai đoạn viết. Yêu cầu của thầy hướng dẫn: báo cáo TP/TN/FP/
 tự gieo: pyLoad (CVE, bản vá do ta viết) và artifact-keeper (lỗi vendor, bản vá của vendor), hai bằng chứng ngang nhau.
 
 **Mô hình chọn transition.** Naive Bayes trên token path, trường và verb của mỗi op ghi; chấm op, trường vai trò, trường
-nạn nhân và giá trị quyền (`docs/naive-bayes.md`). Mô hình bỏ lặp học từ corpus gán nhãn lại (`infra/gan-nhan/nhan/nhan-hoc.csv`,
+nạn nhân và giá trị quyền (`infra/gan-nhan/README.md`). Mô hình bỏ lặp học từ corpus gán nhãn lại (`infra/gan-nhan/nhan/nhan-hoc.csv`,
 209 op T trên 10.381 op ghi; dữ liệu, nhãn, script và mô hình: `infra/gan-nhan/`). Trên nửa thi (237 spec, 8.674 op ghi, 153 op T): 101 op T có điểm dương (66,0%,
 Clopper–Pearson 57,9–73,5%), 523 trong 624 op điểm dương mang nhãn N. Còn viết tay: `1, 0, 2` cho trường số khi hạ quyền, `0` khi nâng operator, token `id`. Cổng posterior > 0,5 cũng chặn phán quyết
 (`RestSecurityOracle.kt:580`, `:583` ở HEAD).
@@ -189,30 +189,26 @@ Clopper–Pearson 57,9–73,5%), 523 trong 624 op điểm dương mang nhãn N. 
 
 **Hạn chế phải viết.** A2/A3 chưa chứng minh; mã từ chối chưa cấu hình được (bản vá của artifact-keeper trả 401);
 không khẳng định recall trên app lạ; lượt nâng operator gửi `0` cho trường số, nên app lấy số lớn làm quyền cao không
-nâng được; C4 chỉ so nhóm mã của các call trước source (`docs/results.md` §7).
+nâng được; C4 chỉ so nhóm mã của các call trước source (Chương 5, Chương 6).
 
 ## 7. Tra ở đâu
 
 | Cần | File |
 |---|---|
-| Định nghĩa oracle | `docs/metamorphic-authz-relations.md` |
-| Số, soát tay, hạn chế, cách viết | `docs/results.md` |
-| Luận điểm, bằng chứng, giới hạn từng luận điểm | `docs/argument.md` |
-| Related work, tính mới, trích dẫn đã kiểm | `docs/related-work.md` |
+| Luận văn: related work (Chương 2), oracle (Chương 3), số và hạn chế (Chương 5) | `writing/latex/chapters/` |
+| Số đo, cách đếm | `infra/em-results/tr2-final-20261126/PROTOCOL.md` |
 | Thay đổi mã, điểm tích hợp, mã fault | `infra/evomaster-ext/README.md` |
 | Sổ jar đầy đủ | `infra/evomaster-ext/jars.md` |
 | Self-test cho mỗi thay đổi mã | `infra/evomaster-ext/selftest/` |
-| Mô hình Naive Bayes (M2, M1): cách tính, kiểm chéo, file mô hình | `docs/naive-bayes.md` |
 | Gán nhãn: spec gốc, op, nhãn, script học và chấm, mô hình | `infra/gan-nhan/README.md` |
 | Định nghĩa nhãn A, B, C | `infra/gan-nhan/nhan/nhan-ABC.md` |
-| Bản lưu nguồn trích dẫn (BSR INCITS 359 draft, RFC 7643) | `docs/nguon/sources.md` |
-| Probe C4 re-login | `docs/metamorphic-authz-relations.md` §5.6 |
+| Bản lưu nguồn trích dẫn (BSR INCITS 359 draft, RFC 7643) | `writing/nguon/sources.md` |
 | Target reports-api | `infra/reports-api/README.md` |
 | Target vampi-seeded | `infra/vampi-seeded/THESIS-SEED.md` |
-| Target pyLoad và các lệch luật đã khai | `docs/tier2b-pyload-target.md` §3 |
-| Target artifact-keeper: dựng, phần của ta, kiểm tay | `docs/artifact-keeper-target.md` |
-| Dựng bốn target trước một đợt chạy: container, cổng, thứ tự | `docs/targets-bringup.md` |
-| Cách soát tay | skill `em-batch` (After a batch), `docs/results.md` §3 |
+| Target pyLoad và các lệch luật đã khai | `infra/pyload-cve/README.md` §3 |
+| Target artifact-keeper: dựng, phần của ta, kiểm tay | `infra/artifact-keeper-target/README.md` |
+| Dựng bốn target trước một đợt chạy: container, cổng, thứ tự | `infra/targets-bringup.md` |
+| Cách soát tay | skill `em-batch` (After a batch) |
 | Dựng, jar, rollback, git | skill `evomaster-build` |
 | Chạy EvoMaster, batch, soát, replay | skill `em-batch` |
 | HTML sang PDF | skill `render-pdf` |

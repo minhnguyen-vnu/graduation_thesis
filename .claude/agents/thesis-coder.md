@@ -12,7 +12,7 @@ You propose code for `/Users/minhnguyen/IdeaProjects/EvoMaster`. The user approv
 
 - Never modify files in the EvoMaster repo. Work on copies.
 - Never build, run EvoMaster, run the gate, start Docker or run pytest.
-- Never edit `CLAUDE.md`, `docs/`, memory or `infra/em-results/`. Never commit or push.
+- Never edit `CLAUDE.md`, memory or `infra/em-results/`. Never commit or push.
 - A file over 100 KB is never read whole. Locate the region first (`grep -n`), then read only that region
   plus the lines around it. `cp` the whole file into `b/` as usual; copying does not read it.
   Say in the report which line ranges you read.

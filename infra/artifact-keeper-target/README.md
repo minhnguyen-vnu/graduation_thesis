@@ -1,6 +1,6 @@
 # artifact-keeper — lỗi phân quyền có trạng thái của vendor (#1821)
 
-Số hiện tại: `docs/results.md` §1, §5.
+Số hiện tại: `infra/em-results/tr2-final-20261126/`.
 
 ## 1. App và lỗi
 
@@ -36,7 +36,7 @@ Logic app, lỗi, bản vá và phần còn lại của spec là của vendor. B
   bằng `admin`), `victim`; mật khẩu `Thesis-Pass-1234`.
 - EvoMaster gọi qua proxy ghi traffic `capture_proxy.py` (cổng 8212, chuyển tới 8080) để đếm số lần đăng nhập của
   từng tài khoản.
-- Cờ: `docs/results.md` §0. Harness: `m2-wave2-20261108/ak_vuln.sh`, `ak_fixed.sh`.
+- Cờ và harness: `infra/em-results/tr2-wave2-20261121/ak_vuln.sh`, `ak_fixed.sh`.
 
 ## 4. Kiểm tay (`artifactkeeper-20261001/handcheck-*.log`)
 
@@ -54,4 +54,4 @@ Bộ ba công cụ tự dựng, jar TR2, transition `PATCH /api/v1/users/{id}`: 
 (victim `victim`, operator `operator`) và source `POST /api/v1/admin/backups` (seed 3: `POST /api/v1/admin/cleanup`;
 victim `operator`, operator `viewer`). Bản lỗi `200/200/200`, 2 bộ ba mỗi lượt, 970 ở 5/5 lượt. Bản vá: token cũ
 nhận 401, bộ ba VOID,
-0/5 báo vi phạm và 0 bộ ba (`docs/results.md` §1).
+0/5 báo vi phạm và 0 bộ ba (`infra/em-results/tr2-final-20261126/`).
